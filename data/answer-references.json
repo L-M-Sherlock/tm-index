@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 1,
     "scope": "Thoughts Memo and Jarrett Ye answers in the local archive; existing direct links plus independently reviewed textual relationships.",
-    "answers_scanned": 2389,
-    "answers_with_citations": 1393,
-    "translations_cited": 1289,
-    "citation_pairs": 9913,
+    "answers_scanned": 2415,
+    "answers_with_citations": 1409,
+    "translations_cited": 1295,
+    "citation_pairs": 9968,
     "skipped_other_authors": 0,
     "earliest_answer_date": "2017-03-17",
-    "latest_answer_date": "2026-11-18",
+    "latest_answer_date": "2026-12-08",
     "checks": {
       "unique_pairs": true,
       "targets_exist": true,
@@ -16,8 +16,8 @@
       "all_direct_links_retained": true
     },
     "classification_counts": {
-      "1": 8149,
-      "2": 414,
+      "1": 8180,
+      "2": 438,
       "3": 1350,
       "unclassified": 0
     },
@@ -28,128 +28,234 @@
     "unreviewed_submitted_pairs": 0,
     "classification_limitations": "Excerpt validation and blockquote checks do not establish semantic attribution; level 2 requires contextual review of the answer author’s own paraphrase.",
     "incremental_archive_scan": {
-      "archive_base": "1e3772f102444929a534bb84287d7737adccfec5",
-      "archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
+      "archive_base": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
+      "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
       "changes": "all",
       "new_article_ids": [
-        "2098724373855204531",
-        "2099168854605877628",
-        "2099543398021711279",
-        "2099544129046947114",
-        "2099565433678574449",
-        "2099960958772946062",
-        "2100227945059174170",
-        "2100522216823731832",
-        "2100905602411251643",
-        "2101247086901706984",
-        "2101359776634496904",
-        "2101621172253234659",
-        "2101702585862329376",
-        "2101707679865610468",
-        "2102001928645432221",
-        "2102004452093961985",
-        "2102006200615421390",
-        "2102059193201058456",
-        "2102468203410735218",
-        "2102876085436299063",
-        "2103127852757546926",
-        "2103137394409084260",
-        "2103461889414120318",
-        "2103504254212297333",
-        "2103504852005536288",
-        "2103505363291082860",
-        "2103505746315031116",
-        "2103533031562789005",
-        "2103877608198903500",
-        "2104226368514946084",
-        "2104613351229863044",
-        "2104988719879033824",
-        "2105410460992458807",
-        "2105667379665572156",
-        "2105722277195206942",
-        "2106032839716295575",
-        "2106089851644801112"
+        "2103449171722346550",
+        "2106451351161066922",
+        "2106767857329750359",
+        "2107145796508456536",
+        "2107492954214495209",
+        "2107818403939479826",
+        "2107909121223692297",
+        "2108170705774830728",
+        "2108218071651464179",
+        "2108511357586904649",
+        "2108859905746669866",
+        "2109243056910250575",
+        "2109319058726326420",
+        "2109595755858113267",
+        "2109983054987109469",
+        "2110137435258615704",
+        "2110140402917560982",
+        "2110357676672693662",
+        "2110681624304154133",
+        "2110699184965808944",
+        "2110739422257992518",
+        "2110741885228672958",
+        "2111100123178717343",
+        "2111409638595900631",
+        "2112128034862011757",
+        "2112457031269597573",
+        "2112458912213514176",
+        "2113206093014946046",
+        "2113286276535283727"
       ],
-      "plan_sha256": "840aec49680d319e9c84b6c57e8df65a70592786e87cad83563c21524085f3ab",
-      "reviews_sha256": "2b7d1c1f0b3afbd3dd34b798096159d0e18acdb49a60dc04cd8bf54923e24d48",
+      "plan_sha256": "56c4023243a5e75f884deacd6b7d7aadfa967ff2167f0cbdfd3af93af13f7539",
+      "reviews_sha256": "bb2ce5a0506653a524c67a9c13964d9b0fcf9f531cd2ffdbc6ee52ed758b2e90",
       "counts": {
-        "answers_scanned": 2389,
+        "answers_scanned": 2415,
         "skipped_other_authors": 0,
         "earliest_answer_date": "2017-03-17",
-        "latest_answer_date": "2026-11-18",
-        "changed_paths": 2381,
+        "latest_answer_date": "2026-12-08",
+        "changed_paths": 26,
         "deferred": 0,
         "excluded": 0,
         "changes": {
-          "added": 32,
-          "body_changed": 922,
-          "metadata_only": 1427
+          "added": 26
         },
         "candidates": {
-          "add": 117
+          "add": 55
         },
-        "citation_equivalent_body_changes": 922,
+        "citation_equivalent_body_changes": 0,
         "removed_direct_pairs": 0,
         "recheck_inferred_pairs": 0
       },
       "added_answer_ids": [
-        "2098523145795802563",
-        "2099070723050545844",
-        "2099437464461092618",
-        "2099465493610489721",
-        "2099831118455481183",
-        "2100302641586872321",
-        "2100647328378008991",
-        "2100687603272107303",
-        "2100892039282014185",
-        "2101050951633204937",
-        "2101384876125583080",
-        "2101407229572298450",
-        "2101748545137260491",
-        "2101776452035293754",
-        "2102348607085200445",
-        "2102462801965065232",
-        "2102729190273447791",
-        "2103097374788928856",
-        "2103186677997093124",
-        "2103586240226407410",
-        "2103788077844010890",
-        "2103904386929972540",
-        "2104144024143650995",
-        "2104495389110024157",
-        "2104602900072772486",
-        "2104898711260340257",
-        "2104984119050514618",
-        "2105269775324689189",
-        "2105601321533547312",
-        "2105797883681428560",
-        "2105963600389091900",
-        "2106320887763018432"
+        "2106708336779456786",
+        "2107073552230905609",
+        "2107450349028118890",
+        "2107587469973758519",
+        "2107880591760815494",
+        "2108153803279278787",
+        "2108209325118337484",
+        "2108615533411185909",
+        "2108927743928936446",
+        "2108988764597109413",
+        "2109317047222125310",
+        "2109691782518854604",
+        "2109717173119800025",
+        "2110015269108302099",
+        "2110024428377601635",
+        "2111103132990169159",
+        "2111171775564355262",
+        "2111478622032864538",
+        "2111823984186729805",
+        "2112155231400236484",
+        "2112575972323152575",
+        "2112653239699219218",
+        "2112958078270423850",
+        "2113215960320679974",
+        "2113333881961239035",
+        "2113586789915031328"
       ],
       "added_without_citations": [
-        "2099465493610489721",
-        "2100302641586872321",
-        "2101050951633204937",
-        "2101407229572298450",
-        "2101748545137260491",
-        "2102729190273447791",
-        "2103904386929972540",
-        "2104144024143650995",
-        "2104495389110024157",
-        "2104602900072772486",
-        "2104984119050514618",
-        "2105797883681428560"
+        "2107450349028118890",
+        "2107587469973758519",
+        "2108153803279278787",
+        "2108988764597109413",
+        "2109717173119800025",
+        "2110015269108302099",
+        "2112155231400236484",
+        "2112653239699219218",
+        "2113215960320679974",
+        "2113586789915031328"
       ],
-      "indexed_answer_metadata_changes": 298,
-      "citing_answers_added": 20,
-      "pairs_added": 117,
+      "indexed_answer_metadata_changes": 0,
+      "citing_answers_added": 16,
+      "pairs_added": 55,
       "pairs_reclassified": 0,
       "pairs_removed": 0,
-      "affected_pairs_sha256": "a7c84c7be2213c2558180aedf520dd2570119bb3fb85a0dc5e20f5ee0ecd927d",
+      "affected_pairs_sha256": "d1edb046fa9fc5a1e26938011ccb9ad804ee94223d64b9b3d65f9262f2f5ecf4",
       "pair_dispositions": [],
       "scope": "Direct archive links and reviewed changes to existing pairs in the selected archive scope."
     },
-    "last_full_archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0"
+    "last_full_archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+    "incremental_archive_history": [
+      {
+        "archive_base": "1e3772f102444929a534bb84287d7737adccfec5",
+        "archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
+        "changes": "all",
+        "new_article_ids": [
+          "2098724373855204531",
+          "2099168854605877628",
+          "2099543398021711279",
+          "2099544129046947114",
+          "2099565433678574449",
+          "2099960958772946062",
+          "2100227945059174170",
+          "2100522216823731832",
+          "2100905602411251643",
+          "2101247086901706984",
+          "2101359776634496904",
+          "2101621172253234659",
+          "2101702585862329376",
+          "2101707679865610468",
+          "2102001928645432221",
+          "2102004452093961985",
+          "2102006200615421390",
+          "2102059193201058456",
+          "2102468203410735218",
+          "2102876085436299063",
+          "2103127852757546926",
+          "2103137394409084260",
+          "2103461889414120318",
+          "2103504254212297333",
+          "2103504852005536288",
+          "2103505363291082860",
+          "2103505746315031116",
+          "2103533031562789005",
+          "2103877608198903500",
+          "2104226368514946084",
+          "2104613351229863044",
+          "2104988719879033824",
+          "2105410460992458807",
+          "2105667379665572156",
+          "2105722277195206942",
+          "2106032839716295575",
+          "2106089851644801112"
+        ],
+        "plan_sha256": "840aec49680d319e9c84b6c57e8df65a70592786e87cad83563c21524085f3ab",
+        "reviews_sha256": "2b7d1c1f0b3afbd3dd34b798096159d0e18acdb49a60dc04cd8bf54923e24d48",
+        "counts": {
+          "answers_scanned": 2389,
+          "skipped_other_authors": 0,
+          "earliest_answer_date": "2017-03-17",
+          "latest_answer_date": "2026-11-18",
+          "changed_paths": 2381,
+          "deferred": 0,
+          "excluded": 0,
+          "changes": {
+            "added": 32,
+            "body_changed": 922,
+            "metadata_only": 1427
+          },
+          "candidates": {
+            "add": 117
+          },
+          "citation_equivalent_body_changes": 922,
+          "removed_direct_pairs": 0,
+          "recheck_inferred_pairs": 0
+        },
+        "added_answer_ids": [
+          "2098523145795802563",
+          "2099070723050545844",
+          "2099437464461092618",
+          "2099465493610489721",
+          "2099831118455481183",
+          "2100302641586872321",
+          "2100647328378008991",
+          "2100687603272107303",
+          "2100892039282014185",
+          "2101050951633204937",
+          "2101384876125583080",
+          "2101407229572298450",
+          "2101748545137260491",
+          "2101776452035293754",
+          "2102348607085200445",
+          "2102462801965065232",
+          "2102729190273447791",
+          "2103097374788928856",
+          "2103186677997093124",
+          "2103586240226407410",
+          "2103788077844010890",
+          "2103904386929972540",
+          "2104144024143650995",
+          "2104495389110024157",
+          "2104602900072772486",
+          "2104898711260340257",
+          "2104984119050514618",
+          "2105269775324689189",
+          "2105601321533547312",
+          "2105797883681428560",
+          "2105963600389091900",
+          "2106320887763018432"
+        ],
+        "added_without_citations": [
+          "2099465493610489721",
+          "2100302641586872321",
+          "2101050951633204937",
+          "2101407229572298450",
+          "2101748545137260491",
+          "2102729190273447791",
+          "2103904386929972540",
+          "2104144024143650995",
+          "2104495389110024157",
+          "2104602900072772486",
+          "2104984119050514618",
+          "2105797883681428560"
+        ],
+        "indexed_answer_metadata_changes": 298,
+        "citing_answers_added": 20,
+        "pairs_added": 117,
+        "pairs_reclassified": 0,
+        "pairs_removed": 0,
+        "affected_pairs_sha256": "a7c84c7be2213c2558180aedf520dd2570119bb3fb85a0dc5e20f5ee0ecd927d",
+        "pair_dispositions": [],
+        "scope": "Direct archive links and reviewed changes to existing pairs in the selected archive scope."
+      }
+    ]
   },
   "answers": {
     "100251915285": {
@@ -15474,6 +15580,182 @@
       "date": "2026-11-18",
       "url": "https://www.zhihu.com/question/1930941492928681739/answer/2106320887763018432",
       "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2106320887763018432.html"
+    },
+    "2106708336779456786": {
+      "id": "2106708336779456786",
+      "question_id": "2102358744822702515",
+      "title": "如何看待部分家长让孩子「只上半天学」，下午接回家自主安排？",
+      "author": "Thoughts Memo",
+      "created_time": 1795058408,
+      "voteup_count": 1053,
+      "date": "2026-11-19",
+      "url": "https://www.zhihu.com/question/2102358744822702515/answer/2106708336779456786",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2106708336779456786.html"
+    },
+    "2107073552230905609": {
+      "id": "2107073552230905609",
+      "question_id": "2104144183305020551",
+      "title": "为什么黑格尔说中国没有历史？",
+      "author": "Thoughts Memo",
+      "created_time": 1795145482,
+      "voteup_count": 2111,
+      "date": "2026-11-20",
+      "url": "https://www.zhihu.com/question/2104144183305020551/answer/2107073552230905609",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2107073552230905609.html"
+    },
+    "2107880591760815494": {
+      "id": "2107880591760815494",
+      "question_id": "2107620110105932525",
+      "title": "Lean与 Mathlib 社区联合声明，正式确认 Alpöge 对黎曼猜想的证明正确，这意味着什么？",
+      "author": "Thoughts Memo",
+      "created_time": 1795337895,
+      "voteup_count": 699,
+      "date": "2026-11-22",
+      "url": "https://www.zhihu.com/question/2107620110105932525/answer/2107880591760815494",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2107880591760815494.html"
+    },
+    "2108209325118337484": {
+      "id": "2108209325118337484",
+      "question_id": "2008540584479044378",
+      "title": "如何看待马督工「宁可什么不干，锻炼身体，也不要去考公」的观点？",
+      "author": "Thoughts Memo",
+      "created_time": 1795416271,
+      "voteup_count": 3007,
+      "date": "2026-11-23",
+      "url": "https://www.zhihu.com/question/2008540584479044378/answer/2108209325118337484",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2108209325118337484.html"
+    },
+    "2108615533411185909": {
+      "id": "2108615533411185909",
+      "question_id": "2108319735347504730",
+      "title": "英伟达董事会恢复黄仁勋总裁、CEO 及董事会成员职务，哪些信息值得关注？",
+      "author": "Thoughts Memo",
+      "created_time": 1795513119,
+      "voteup_count": 167,
+      "date": "2026-11-24",
+      "url": "https://www.zhihu.com/question/2108319735347504730/answer/2108615533411185909",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2108615533411185909.html"
+    },
+    "2108927743928936446": {
+      "id": "2108927743928936446",
+      "question_id": "2091460804847596469",
+      "title": "为什么现在当教师越来越难？",
+      "author": "Thoughts Memo",
+      "created_time": 1795587556,
+      "voteup_count": 1662,
+      "date": "2026-11-25",
+      "url": "https://www.zhihu.com/question/2091460804847596469/answer/2108927743928936446",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2108927743928936446.html"
+    },
+    "2109317047222125310": {
+      "id": "2109317047222125310",
+      "question_id": "2109206326266143005",
+      "title": "如何看待上海一女教师上课时被老鼠钻进裤子，强忍恐惧隔裤捏鼠上完整节课？",
+      "author": "Thoughts Memo",
+      "created_time": 1795680373,
+      "voteup_count": 2706,
+      "date": "2026-11-26",
+      "url": "https://www.zhihu.com/question/2109206326266143005/answer/2109317047222125310",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2109317047222125310.html"
+    },
+    "2109691782518854604": {
+      "id": "2109691782518854604",
+      "question_id": "623563443",
+      "title": "二次元属于小资产阶级腐朽情调吗？",
+      "author": "Thoughts Memo",
+      "created_time": 1795769717,
+      "voteup_count": 1393,
+      "date": "2026-11-27",
+      "url": "https://www.zhihu.com/question/623563443/answer/2109691782518854604",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2109691782518854604.html"
+    },
+    "2110024428377601635": {
+      "id": "2110024428377601635",
+      "question_id": "570289639",
+      "title": "读过的书记不住内容，是不是书就白读了？读书还有何意义，如何改善？",
+      "author": "Thoughts Memo",
+      "created_time": 1795849026,
+      "voteup_count": 201,
+      "date": "2026-11-28",
+      "url": "https://www.zhihu.com/question/570289639/answer/2110024428377601635",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2110024428377601635.html"
+    },
+    "2111103132990169159": {
+      "id": "2111103132990169159",
+      "question_id": "2107390437933707560",
+      "title": "《Gta6》M站用户开分仅3.7分，现已5.4分，如何看待用户评分与媒体评分两极分化？",
+      "author": "Thoughts Memo",
+      "created_time": 1796106209,
+      "voteup_count": 338,
+      "date": "2026-12-01",
+      "url": "https://www.zhihu.com/question/2107390437933707560/answer/2111103132990169159",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2111103132990169159.html"
+    },
+    "2111171775564355262": {
+      "id": "2111171775564355262",
+      "question_id": "2097354391070291569",
+      "title": "如何看待即使在山河四省，也有很多高中生疯狂玩游戏、抄作业、早恋、摆烂，最后全凭高考分数考上985的？",
+      "author": "Thoughts Memo",
+      "created_time": 1796122574,
+      "voteup_count": 419,
+      "date": "2026-12-01",
+      "url": "https://www.zhihu.com/question/2097354391070291569/answer/2111171775564355262",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2111171775564355262.html"
+    },
+    "2111478622032864538": {
+      "id": "2111478622032864538",
+      "question_id": "2081114009227546958",
+      "title": "怎么看待美国私立 K-12 学校 Alpha School？",
+      "author": "Thoughts Memo",
+      "created_time": 1796195732,
+      "voteup_count": 316,
+      "date": "2026-12-02",
+      "url": "https://www.zhihu.com/question/2081114009227546958/answer/2111478622032864538",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2111478622032864538.html"
+    },
+    "2111823984186729805": {
+      "id": "2111823984186729805",
+      "question_id": "2111218798225253899",
+      "title": "如何看待两支华人社区队伍通过AI和公众协作尝试证明哥德巴赫猜想，几乎同时攻克了全体偶数「1+2」?",
+      "author": "Thoughts Memo",
+      "created_time": 1796278073,
+      "voteup_count": 655,
+      "date": "2026-12-03",
+      "url": "https://www.zhihu.com/question/2111218798225253899/answer/2111823984186729805",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2111823984186729805.html"
+    },
+    "2112575972323152575": {
+      "id": "2112575972323152575",
+      "question_id": "2111597006275753015",
+      "title": "如何看待马前卒声称高考分省录取比种姓制度还野蛮，并怀疑背后存在阴谋论？",
+      "author": "Thoughts Memo",
+      "created_time": 1796457361,
+      "voteup_count": 147,
+      "date": "2026-12-05",
+      "url": "https://www.zhihu.com/question/2111597006275753015/answer/2112575972323152575",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2112575972323152575.html"
+    },
+    "2112958078270423850": {
+      "id": "2112958078270423850",
+      "question_id": "2112504289193207372",
+      "title": "如何看待颜宁团队Nature论文遭PubPeer 5条新评论质疑：非饱和区删除32点以反转结论权重？",
+      "author": "Thoughts Memo",
+      "created_time": 1796548462,
+      "voteup_count": 3349,
+      "date": "2026-12-06",
+      "url": "https://www.zhihu.com/question/2112504289193207372/answer/2112958078270423850",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2112958078270423850.html"
+    },
+    "2113333881961239035": {
+      "id": "2113333881961239035",
+      "question_id": "2113072046775218276",
+      "title": "饶毅评价颜宁团队文章数据造假的内容多次被删，其账号饶毅科学现已违规被禁止关注，背后的原因可能是什么？",
+      "author": "Thoughts Memo",
+      "created_time": 1796638061,
+      "voteup_count": 319,
+      "date": "2026-12-07",
+      "url": "https://www.zhihu.com/question/2113072046775218276/answer/2113333881961239035",
+      "archive_url": "https://l-m-sherlock.github.io/ZhiHuArchive/2113333881961239035.html"
     }
   },
   "edges": [
@@ -23217,6 +23499,34 @@
       }
     },
     {
+      "answer_id": "2111103132990169159",
+      "article_id": "64571517",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[1]处论述不同审美阈值决定受众偏好：入门级产品令新手惊艳却让老手生厌，复杂作品令老手满意却对新手门槛过高；这具体化用了目标译文关于预备知识水平决定听众对信息熵与节奏复杂度偏好的核心机制，判 2 级。",
+        "answer_evidence": "gateway 级别的东西可能会让新手大呼「是神作！」，但同样的东西就让老鸟无聊到想吐。反过来，让老鸟玩不腻的东西对新手来说往往太过复杂，门槛太高。",
+        "article_evidence": "对于一个更老练的听众来说，有一点切分音是将更受欢迎的。然而，切分音需要一定程度的预先学习。那些对音乐了解较少的人可能会被增加的节奏复杂性弄糊涂。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "e92b883bc094a691669e78e65e9644706a0238485743261958e90f6fea080734",
+        "content_sha256": "90a4af5a6e6b45571446ae390128c7049e75c62901e7139f51cb2a7bec4884ae",
+        "article_source_sha256": "f2f1159c4ab354e81de8ab0c9e2ef5279ae6f6c4308566ea5b90ab8f73517e90",
+        "article_content_sha256": "683eedc493379dda76127256285c29f6e00f0a6ad7dab366b1189f8f9d24946b",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "1578551193",
       "article_id": "64572381",
       "via": [
@@ -28830,6 +29140,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2112575972323152575",
+      "article_id": "67390960",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文主张学校里的英语教学可能是副作用，取消后反而能减少「毒性记忆」和「外语 PTSD」并提高英语平均水准；这实质化用了该译文关于学校强制不当教学将学习与恐惧焦虑情绪关联、从而损害学习与兴趣的核心机制。",
+        "answer_evidence": "学校里的英语教学搞不好是副作用，取消了说不定能减少毒性记忆 和外语 PTSD，从而反过来提高学生的英语平均水准。",
+        "article_evidence": "而毒性记忆最为危险，因为它可能导致对学习的恐惧、对学校的恐惧，甚至可能引发某些学习障碍。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1273d62953f88b2803eaa71e9868b9c9c4e4a65ef639676e2d9a13e2a6f65ae7",
+        "content_sha256": "3d4cc113a6a6ada3007656ec2c5c549187d4e6e9f0e9e99c693387ea30e4ace4",
+        "article_source_sha256": "fc1bbcf875226a9eaae467b6c7dcc706c6c61d0a94f194a13ba65e3a7e76ff11",
+        "article_content_sha256": "0fc1e36f833b5328b9d0adaebecd5b8bf617c7c58606557de551bf33604e4364",
+        "occurrences": 1
       }
     },
     {
@@ -41043,6 +41381,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111171775564355262",
+      "article_id": "259398622",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文以「一切学习本质上都是自学」鼓励抄作业腾出时间刷教辅备考并附[3]处链接，但未展开目标译文关于传统教师过时、语义距离导致无效学习或（注释所引）人类专家互动不可替代的具体论述，判 1 级。",
+        "answer_evidence": "自学两个小时顶你在班里坐一天。其实一切学习本质上都是自学。",
+        "article_evidence": "我们还需要老师吗？",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "d19163569129d6f16d911ee79b6ff1b67348d49c6c6f49b3683e5c07e1594206",
+        "content_sha256": "15a9a4b66c67aca787c8cc1907ec88240d63743645a249ecc11fc0914c67b580",
+        "article_source_sha256": "5d432252b8d2608910efbed7af343ebf487b4a7a81800c825c68ef4fc39deb80",
+        "article_content_sha256": "66a63298ce7f5913bd739c4550e4da18266b9e79df6d27f7ce42fa8bd69fabe6",
+        "occurrences": 1
       }
     },
     {
@@ -89043,6 +89409,34 @@
       }
     },
     {
+      "answer_id": "2111171775564355262",
+      "article_id": "420924493",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文在[1]处仅笼统提出「按时复习、提前规划复习」的备考建议，未在正文中展开目标文献综述关于间隔测试优于集中测试的实验对照与间隔效应结论，实证依据仅见注释摘句，判 1 级。",
+        "answer_evidence": "而如果你天生没有特异功能，那么按时复习、提前规划复习",
+        "article_evidence": "(3/5) 高效学习的间隔重复——文献综述之间隔效应",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "d19163569129d6f16d911ee79b6ff1b67348d49c6c6f49b3683e5c07e1594206",
+        "content_sha256": "15a9a4b66c67aca787c8cc1907ec88240d63743645a249ecc11fc0914c67b580",
+        "article_source_sha256": "f049d639021a03a212b4ee3afec0b7fecb6559992af800ad4884aea59ca1c07b",
+        "article_content_sha256": "7a99dea817c7e6334f37bbec79e96fd981ed368eb30bb1691cef2c1a31df3916",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2446038124",
       "article_id": "421580357",
       "via": [
@@ -116268,6 +116662,34 @@
       }
     },
     {
+      "answer_id": "2106708336779456786",
+      "article_id": "550075365",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅担忧孩子中午独自接走会少了很多和同龄人相处的机会，未化用目标译文关于自主教育四种生物学内驱力或通过社交游戏学习谈判妥协的论点；引文仅见于注释标签。",
+        "answer_evidence": "少了很多和同龄人相处的机会",
+        "article_evidence": "自主教育的生物学基础",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
+        "article_source_sha256": "73d82299ef5ed3b471e1c3f85bab812bae8410580e7779cc65f97c68b291ffc0",
+        "article_content_sha256": "d10eaa42f46661b99f3c8762d68c2c74174c486564bbd4aa0c21b4b0eb0e5883",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2834169225",
       "article_id": "550695797",
       "via": [
@@ -123371,6 +123793,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2112575972323152575",
+      "article_id": "563595807",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在讨论英语学习时提及「主要看你的学习方法」并附参考注释[2]，未出现或改述该译文关于沉浸式学习、可理解输入或通过持续接触外语材料习得直觉的观点。",
+        "answer_evidence": "我觉得英语好不好主要看你的学习方法",
+        "article_evidence": "沉浸学习很简单，就是与语言不断接触，如看电视，读书，网上冲浪等。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1273d62953f88b2803eaa71e9868b9c9c4e4a65ef639676e2d9a13e2a6f65ae7",
+        "content_sha256": "3d4cc113a6a6ada3007656ec2c5c549187d4e6e9f0e9e99c693387ea30e4ace4",
+        "article_source_sha256": "a7279891e5f247f2185fee3f07f88b0ca31c7f88e90a6fea8bc8a05e17da4809",
+        "article_content_sha256": "80ff8b239e5e3648bc33b2810226d87eb8335e7d56488cedffd69a460d8f8569",
+        "occurrences": 1
       }
     },
     {
@@ -133119,6 +133569,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2110024428377601635",
+      "article_id": "587341222",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[2]处指出大脑在语言习得敏感期内会无意识地从输入中提取语言规则、不需要显式教学，具体改述了目标译文关于幼儿无需被直接教授语法、仅凭自然语言接触即可掌握隐含语法规则的论点，判 2 级。",
+        "answer_evidence": "在这个语言习得的敏感期内，大脑会无意识地从输入中提取语言规则",
+        "article_evidence": "四岁的孩子无法描述他们语言的语法规则（大多数成年人也做不到），但他们对规则的隐含知识在他们的语言和理解中很清楚。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "177cc445a164b469e8f9e190e97b210ba45f14f285480d02c7f14f9f2de48410",
+        "content_sha256": "530a6bb0715f37d2514015807f3bce7b8eeb701d9787147edacba27a911dbe1a",
+        "article_source_sha256": "9472386139c503f117edc826c88bccb792e9101a578910ffeeae72a12dd22651",
+        "article_content_sha256": "9d2f01c2c56be395dea27b72eee3c519ddd9ab5613af819008516562503698ee",
+        "occurrences": 1
       }
     },
     {
@@ -144801,6 +145279,34 @@
       }
     },
     {
+      "answer_id": "2111478622032864538",
+      "article_id": "619039070",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[8]处明确点名心理学家 Peter Gray 把学校比作剥夺自由的监狱，并展开阐述学校将学生关在固定房间、按铃声作息与强制服从；这直接归属并改述了目标译文「学校即监狱」及剥夺自由与尊严的核心主张，判 2 级。",
+        "answer_evidence": "还是心理学家 Peter Gray 直白地把学校比作剥夺自由的监狱",
+        "article_evidence": "在这两个地方，你的自由和尊严都被剥夺了。他们会告诉你必须做什么，如果你不遵守，你就会受到惩罚。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "08eb80504f837bc7b225267b431031a8eea4812e6270771ff5c34839a57c255e",
+        "article_content_sha256": "9384bc5d36300ce8f079b366b5bb46dbe71ebb3ac1fa3fc44d4ae7ef308dd664",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2981394885",
       "article_id": "619231929",
       "via": [
@@ -152538,6 +153044,34 @@
       }
     },
     {
+      "answer_id": "2108927743928936446",
+      "article_id": "654077958",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文先具体刻画年轻女教师怀着呵护学生的美好初衷入职、面对难管的课堂秩序与学生不听指令而幻想破灭，继而在[3]处概括“教师这个群体中不乏很多幼稚的理想主义者”；这与目标译文关于新教师怀抱热爱与进步理念进入教室、却因维持秩序的现实而被迫抛却理想的具体论断相符，属于改写化用。",
+        "answer_evidence": "她抱着美好的初衷，想要呵护祖国未来的花朵。结果一旦踏入工作，此前所有的幻想都显得可笑无比。",
+        "article_evidence": "大多数新教师，从师范院校毕业后，刚步入教师行列，都以为自己会成为进步教育者。毕竟，他们选择当老师是因为热爱孩子；在师范课上，他们读和听到的教育理念，大多数为进步理念——指导、培养和启发，而非强制。但是，后来，他们进入了教室的现实世界。在那里，一个教室里有 30 个孩子，老师需要维持秩序，需要做点什么让学习活动看起来正在进行；他们的进步思想很快就被抛到了脑后。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "54407522b9da213f0083938e3fd9cbf03d12c53928d16b8c0536353663c5940b",
+        "content_sha256": "1926011cbf6634a544f00c9a4a32e9580ed8b40316f073a33f9b09e968bebfcb",
+        "article_source_sha256": "97ac4d220d771103383b129bb7c7f8a6d888b50e860c344e3927961be5637895",
+        "article_content_sha256": "035db538cf4d57836c5c13e5be6b297bd6d80ad2dac62ab0b3e0fa19324af24f",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3377995974",
       "article_id": "654291628",
       "via": [
@@ -155845,6 +156379,34 @@
       }
     },
     {
+      "answer_id": "2106708336779456786",
+      "article_id": "663170709",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅泛泛提及“社区也能在这方面做些帮助”，未展开目标译文反对把户外问题塞进学校课程、提倡缩短课时与组织邻里互相看护儿童的具体主张；邻里看护引文仅见于注释标签。",
+        "answer_evidence": "当然，社区也能在这方面做些帮助。",
+        "article_evidence": "「不让孩子留在室内」：解决国家问题的糟糕方案",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
+        "article_source_sha256": "e3fa3c29a5b3410f777b9fd659af7fd70ee4c809842f2e5d6c306669d2d9b85d",
+        "article_content_sha256": "9132ad4cc92c1bf299a781e77fb841707354c69bba195b7037f06cab25ee1643",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3334605503",
       "article_id": "663375434",
       "via": [
@@ -156356,6 +156918,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2110024428377601635",
+      "article_id": "665212298",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[1]处指出阅读书面语能使大脑习惯各种长难句与复杂结构、刺激语言系统发展，具体改述了目标译文关于阅读故事有效培养语言能力且文学语言远比日常用语丰富复杂的观点，判 2 级。",
+        "answer_evidence": "阅读书面语可以让你的大脑习惯各种长难句",
+        "article_evidence": "阅读引人入胜的故事能有效培养语言能力。但文学语言比我们日常使用的语言要丰富且复杂得多。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "177cc445a164b469e8f9e190e97b210ba45f14f285480d02c7f14f9f2de48410",
+        "content_sha256": "530a6bb0715f37d2514015807f3bce7b8eeb701d9787147edacba27a911dbe1a",
+        "article_source_sha256": "e3c05f80fdc337a18d0f5816982b740908eb6a1120e1d955c1920bebef893aab",
+        "article_content_sha256": "3d4dd426de4b1bf48e3b1cee967dc5217614ddf939259a1270a3b0dd9a94f402",
+        "occurrences": 1
       }
     },
     {
@@ -157863,6 +158453,34 @@
       }
     },
     {
+      "answer_id": "2108209325118337484",
+      "article_id": "670118024",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文呼应题干中的“锻炼身体”，建议焦虑时去打球举铁流汗以给情绪找出口；未涉及目标译文关于生理性叹息、扩展视野、提高压力阈值或神经递质调节等具体压力管理机制，仅作一般运动减压的常规关联。",
+        "answer_evidence": "我觉得先多锻炼身体，多去打打球或者举举铁，给自己的情绪找个出口。",
+        "article_evidence": "斯坦福教授 Huberman：如何应对压力与焦虑 ep.10",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "e47c9f890d166eb795bc71a0ed79c91c80db38c402c019e090f828e07653c887",
+        "content_sha256": "b0c245ed01d4248281819eacae9357599737c643c36c14c617675f928963fbe5",
+        "article_source_sha256": "4345c5f71dcd52341e31dde06fa5ed81f4313395a909d1958f5b430aea40ca3c",
+        "article_content_sha256": "3a2778e44e2bab4f4b484d09fb1ba61a54bdce775919129102c3ac59112872b2",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3334605503",
       "article_id": "670175623",
       "via": [
@@ -158221,6 +158839,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2108615533411185909",
+      "article_id": "670565447",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文以“先出门晒晒太阳，touch some grass，让自己健康点儿”调侃整天窝在床上刷手机骂人的网民，未化用目标译文关于自然光照校准昼夜节律、调节皮质醇与褪黑素分泌的科学机制；节律校准内容仅见于注释标签。",
+        "answer_evidence": "很多人的当务之急，是先出门晒晒太阳，touch some grass，让自己健康点儿。",
+        "article_evidence": "斯坦福教授 Huberman：如何驾驭夜间睡眠，焕发日间活力？ ep.2",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "a824a1be443d39710b647c85907029c59bb4eac7b1f334aeaeb7c00f3005a156",
+        "content_sha256": "10dc774ec28b35d6dd0545f44c91c9b42fb580764d77adb6f806eda88a59a841",
+        "article_source_sha256": "e2beb9c052b6170adc34fb63b365e7857f416f488ecd40997ed83a0f7629db25",
+        "article_content_sha256": "bba98b07c081b776c72ca89cb85d57453b35810cecb33ef3c68c0fe46661eb68",
+        "occurrences": 1
       }
     },
     {
@@ -162215,6 +162861,34 @@
       }
     },
     {
+      "answer_id": "2106708336779456786",
+      "article_id": "695300958",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文只在“省下来的大把时间”处附注链接，后文谈吃饭、午睡、晒太阳及避免补习班，未化用目标译文“基于玩耍和探索的自我教育需要大量无权威施压的自由时间”这一核心论点；摘句仅见于注释标签。",
+        "answer_evidence": "如果家里有条件，下午把孩子接回来确实划算得多。省下来的大把时间",
+        "article_evidence": "Gray：自我教育的时间成本很高",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
+        "article_source_sha256": "9671f8121dd79a07000f740e77ff48af403d3e0c8a3208c1ae82abae4502b8d7",
+        "article_content_sha256": "2795de6aab5f7c38253776e4666e4e27057bad08d9a89181858acbfa94b015a5",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3534129065",
       "article_id": "695734923",
       "via": [
@@ -162442,6 +163116,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111478622032864538",
+      "article_id": "696496012",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[9]处点名喊出「去学校化」的 Ivan Illich，批评现代学校将学生关在固定房间训练顺从、垄断托育并主张推倒传统学校与打破垄断；这具体改述了目标译文关于学校替代并垄断学习、迫使个体在权威环境中沦为顺从工具并应去中心化的核心观点，判 2 级。",
+        "answer_evidence": "现代学校之所以把孩子关在固定房间里、按铃声作息、强迫他们忍受长达数小时的无聊，很大程度上是为了把精力过剩的青少年集中看管起来，顺便训练出符合工业社会要求的顺从。",
+        "article_evidence": "学校教育不仅要求个体在人造的、权威的环境中度过大部分时间，学习别人设定的课题，还使他们成为维护一种规定社会秩序的听话工具。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "6e2411700cf92ef0a8f18875d118511147caf0e5ca54041c8cb104059995e78f",
+        "article_content_sha256": "0e0e612fe3dd06179fba4e78c61185dd4f20bd35b580987f7070e6dadaa8be7b",
+        "occurrences": 1
       }
     },
     {
@@ -168325,6 +169027,62 @@
       }
     },
     {
+      "answer_id": "2108927743928936446",
+      "article_id": "708518560",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文以女教师率先精神崩溃为引，在[4]处明确论断“在我看来他们并不比那些受苦的学生好过多少，他们的灵魂也在煎熬”，直接改写了目标译文关于学校制度化教学的摧残波及所有人、连教师也不能幸免的具体主张，无逐字照录。",
+        "answer_evidence": "在我看来他们并不比那些受苦的学生好过多少，他们的灵魂也在煎熬。",
+        "article_evidence": "在七堂课的摧残下，包括老师在内，没有一个人可以完全幸免。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "54407522b9da213f0083938e3fd9cbf03d12c53928d16b8c0536353663c5940b",
+        "content_sha256": "1926011cbf6634a544f00c9a4a32e9580ed8b40316f073a33f9b09e968bebfcb",
+        "article_source_sha256": "ef8e6efa9f239c9891229e8af3b83834f341260f9db6e534e4679e4144e326bf",
+        "article_content_sha256": "cf855df6874ad03068e6091a4833ca33b28b82e98ad09ee81a5ffb2c57fd1ab6",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2109317047222125310",
+      "article_id": "708518560",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅以「驯化学生」四字标签概括教师工作的一部分并附[4]处注释，未展开该演讲关于「七堂课」、抑制好奇心或服从训练的具体论述，相关内容仅见注释摘句，判 1 级。",
+        "answer_evidence": "教师这份工作的本质是「托育」\n加上「驯化学生」",
+        "article_evidence": "学校教授的七堂课 - 1991 年纽约州年度最佳教师 John Taylor Gatto 演讲",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "63f7604f37c79c73ca991b640bd85bc4fc096758206de8c5a7fd552e61d07891",
+        "content_sha256": "70a9e4f2907efc4a5a334b42046131037e944d15402414a79701992c64e13567",
+        "article_source_sha256": "ef8e6efa9f239c9891229e8af3b83834f341260f9db6e534e4679e4144e326bf",
+        "article_content_sha256": "cf855df6874ad03068e6091a4833ca33b28b82e98ad09ee81a5ffb2c57fd1ab6",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3564906726",
       "article_id": "708841879",
       "via": [
@@ -171135,6 +171893,34 @@
       }
     },
     {
+      "answer_id": "2106708336779456786",
+      "article_id": "711526074",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在列举公立学校分上午班和下午班的国家时于“阿根廷”后附注链接，借其研究背景佐证分班制度；未涉及目标译文关于作息时间型匹配、睡眠债或教育与学习脱节的论点。",
+        "answer_evidence": "马来西亚和巴西、阿根廷",
+        "article_evidence": "教育和学习无关",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
+        "article_source_sha256": "eeba927f95aff463c014f45622902edf424322e02757b17020145a914992d499",
+        "article_content_sha256": "883f55550ea7f147d0366c25b2f382e49870e8fc1b30dabb67573fd26b4f06e8",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3585303679",
       "article_id": "712219496",
       "via": [
@@ -172321,6 +173107,34 @@
       }
     },
     {
+      "answer_id": "2113333881961239035",
+      "article_id": "712750254",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅以反讽语气提及「靠的就是顶层大牛们心照不宣的秩序默契」并附参考注释[2]，未展开该译文关于科研选拔以牺牲高智商和创造力为代价筛选尽责性与合群性的核心论证。",
+        "answer_evidence": "当代科学界之所以能保持一团和气，稳步迈向世界一流，靠的就是顶层大牛们心照不宣的秩序默契！",
+        "article_evidence": "随着「同行评议」机制在科学界日益占据主导地位，科学家的亲和力与社交能力被推崇备至，甚至超越了那些才华横溢、洞察力强，但性格直率、反叛权威的真理探索者——后者在过去常常是最杰出科学家的典型代表。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "2bf75da860b0d6f3f24bf1b6b601647dc2a1302b5c247dba8f1c3afca5f53433",
+        "content_sha256": "1f34069b473ba70220f9e0f236c4deaafff4411a2f4047968e56f2242bd0c12c",
+        "article_source_sha256": "f140b805ac8256a83299cfc97682e8cc19255d027ad47867b3f19f9f4f4c2a61",
+        "article_content_sha256": "ef4e645509a52543d8f9f7aa1292dcedb0ede016317171f7a95a9064268789c5",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "3595617414",
       "article_id": "712910928",
       "via": [
@@ -172432,6 +173246,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2109691782518854604",
+      "article_id": "712910928",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文批评教科书预设好坏二元对立、将历史人物塞进模具，并指权威编写的教科书为维持叙事框架而修剪历史细节，[1]即标于该句；这具体改述了目标译文关于学校历史是简化版圣人传记、因妥协灌输而省略或偏颇呈现历史的观点，判 2 级。",
+        "answer_evidence": "教科书总是预设好与坏的二元对立，历史人物被塞进了预设的模具里",
+        "article_evidence": "各种势力都想给孩子灌输内容，而公立学校的教科书正是他们相互妥协的结果。谎言藏得很隐蔽，内容要么是故意省略，要么是有失偏颇。我们在小学学到的历史是简化版的圣人传记",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "31e55c930c9bb643a4cbdc9ddc9cc686f0e6201346ce9bf98dd0831b0ddd909a",
+        "content_sha256": "058aa388303e3a4471b9e7a35d18671adbfda8286c7d2072c2a4409f484e41f7",
+        "article_source_sha256": "a44605f769a3dd9e2fbe9b5204aab65bf4efb10a239efb74a8b3543ed906ab61",
+        "article_content_sha256": "b3352758387d52f52f6eed544a45d11d35e74bc9c0911b7bd0b2baab27bb40c4",
+        "occurrences": 1
       }
     },
     {
@@ -174891,6 +175733,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111171775564355262",
+      "article_id": "718778050",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[2]处结合前文使用 Anki 背卡经历，指出「间隔重复」可通过软件自动化排期以复习知识点，具体改述了目标译文关于借助 Anki 等软件算法自动高效安排复习计划、免去手动排期并避免过度复习的论述，判 2 级。",
+        "answer_evidence": "而「间隔重复」可以通过软件自动化排期以复习知识点",
+        "article_evidence": "这个算法会自动为你安排复习计划，免去了手动安排的麻烦。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "d19163569129d6f16d911ee79b6ff1b67348d49c6c6f49b3683e5c07e1594206",
+        "content_sha256": "15a9a4b66c67aca787c8cc1907ec88240d63743645a249ecc11fc0914c67b580",
+        "article_source_sha256": "aef6cc54213d7aaed833bc2dcb83ffc71fb9ee3a7186a516c4c4cfe0ecfc5539",
+        "article_content_sha256": "34c0c48b8584641fa5620257b14172ee363a2ac9659588dd4eecc7ffb5a1756f",
+        "occurrences": 1
       }
     },
     {
@@ -177366,6 +178236,34 @@
       }
     },
     {
+      "answer_id": "2109691782518854604",
+      "article_id": "3504961873",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[2]处论述在非友即敌的「猎巫」语境下，敌人被剥夺人格与辩护尊严、试图寻找灰度会被视为对敌人的同情；这具体化用了目标译文关于人们将敌人视为天生邪恶、并把按事实否定妖魔化的人打成替敌辩护者的核心观点，判 2 级。",
+        "answer_evidence": "任何试图在受害者身上寻找一点「灰度」的尝试，都会被视为「对敌人的同情」。",
+        "article_evidence": "若有人秉持事实，否定这些细节，便会被视为替敌人辩护，被打成叛徒。很少有人明白，你不是在为敌人开脱，你只是在捍卫事实真相。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "31e55c930c9bb643a4cbdc9ddc9cc686f0e6201346ce9bf98dd0831b0ddd909a",
+        "content_sha256": "058aa388303e3a4471b9e7a35d18671adbfda8286c7d2072c2a4409f484e41f7",
+        "article_source_sha256": "9609014f3e7aa914ffcea2e730c90f709e875b4a92678ab6e9e0c75c535bf6f7",
+        "article_content_sha256": "1de76e7efe06d5e897254415cf2ddca6116d6d775fc71a8fa848c4092d867903",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "541222063",
       "article_id": "3953703611",
       "via": [
@@ -177610,6 +178508,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2113333881961239035",
+      "article_id": "5712542671",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅反讽「对学术权威的绝对敬畏」并附参考注释[1]，未化用该译文关于严密论证和证据在因果图中对专家权威形成屏蔽效应（D-分离）的推理机制。",
+        "answer_evidence": "当今的科学界，最宝贵的品质不是什么敢于质疑，而是对学术权威的绝对敬畏与对科研大局的深刻体谅！",
+        "article_evidence": "但权威的这点可信度优势，仅仅在 其他条件都相同 时才能占上风。一旦出现了更有力的证据和推理，它很容易就会被击败。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "2bf75da860b0d6f3f24bf1b6b601647dc2a1302b5c247dba8f1c3afca5f53433",
+        "content_sha256": "1f34069b473ba70220f9e0f236c4deaafff4411a2f4047968e56f2242bd0c12c",
+        "article_source_sha256": "f64a1ad7fd8cb0bf27d142075356a53da236b8d4a9fe611e91dccf9020a673a7",
+        "article_content_sha256": "a8aa76e01f28660c109e18ff80070defac77e9e9dec4a3b04311eecec07306a7",
+        "occurrences": 1
       }
     },
     {
@@ -182007,6 +182933,34 @@
       }
     },
     {
+      "answer_id": "2111823984186729805",
+      "article_id": "18691292186",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅以「更重要的是，互联网成了承载学术的新载体。」简短提及并附参考注释[2]，未展开该译文关于开放科学如何依托计算机网络在想法、数据和代码上协同构建或元科学创业的论述。",
+        "answer_evidence": "更重要的是，互联网成了承载学术的新载体。",
+        "article_evidence": "现代计算机网络极大地扩展了开放科学的可能性，使科学家能够以前所未有的方式在彼此的想法、数据和代码基础上进行构建。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c8367b4656692b4d7c7fe51d1830bcbc1a302766393ad7dde44aea2286af7165",
+        "content_sha256": "86821cccbb73e039a5b9c26165642d922b43c59fb0625d8b8b8e8341e435e805",
+        "article_source_sha256": "395f7d46e4f5310ed499604b2828c6bfffb313b21403a5a2dd21747ebc2eb244",
+        "article_content_sha256": "72fedef4a6e2cc052d58a19c5405efd9df5375697922996e07ec88385ea0b757",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "98083126105",
       "article_id": "18815822553",
       "via": [
@@ -182619,6 +183573,34 @@
         "content_sha256": "4adc10b0f729f1962018633c56a043a673aeb8e2342baf420c8d91ec6a863a8b",
         "article_source_sha256": "8ea2a24db56ffd77de4e2e4c243f21a9438861726232012fc853f117284ebd24",
         "article_content_sha256": "0b29afd1c3ccead568f56676c6f2e7db4766cf6e16eac450a9625f722b72aa50",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2109317047222125310",
+      "article_id": "20111493435",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文论述社会用圣人光环压低教师待遇，导致有良心的好老师挣得少、干活多而留不下，并在[1]处引用目标译文；这具体改述了译文关于学校教师低薪加剧优秀教师流失、转向更高薪工作的论点，未逐字照录，判 2 级。",
+        "answer_evidence": "而那些老老实实工作，有良心的好老师，挣得少，干活又多。久而久之，有良心的人不想进去当教师，就算进去了也留不下",
+        "article_evidence": "学校教师的低薪更是雪上加霜。我看到许多优秀的教师去从事薪酬更高、更令人满意的工作，其中包括私人家教。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "63f7604f37c79c73ca991b640bd85bc4fc096758206de8c5a7fd552e61d07891",
+        "content_sha256": "70a9e4f2907efc4a5a334b42046131037e944d15402414a79701992c64e13567",
+        "article_source_sha256": "30a0a5aae6708c2c4c1f966035e3867fe4dd4a163d64b3cce7e7ae2ce5d8b987",
+        "article_content_sha256": "d95cd350a63c4b6492786c9987973a0f4b3b2f521f00dd3f2677dce38800224c",
         "occurrences": 1
       }
     },
@@ -183766,6 +184748,34 @@
       }
     },
     {
+      "answer_id": "2111171775564355262",
+      "article_id": "24164944495",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[5]处及总结段主张学习/做题天赋具有先天遗传基础且难以靠一般训练改变，并指出天赋呈多样性、与家庭背景共同决定学业表现；这具体化用了目标译文关于主要认知能力在很大程度上遗传、工作记忆容量尚无证据表明可训练及专业成就依赖基因禀赋与家庭环境的观点（注[5]补充了遗传只影响习得速度的限定），判 2 级。",
+        "answer_evidence": "我觉得做题天赋这个东西基本是天生的，后天能改变的不多。",
+        "article_evidence": "可以肯定的是，大多数主要认知能力在很大程度上是遗传的，而与实现卓越成就相关的所有性格倾向特征也都表现出中等程度的遗传性。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "d19163569129d6f16d911ee79b6ff1b67348d49c6c6f49b3683e5c07e1594206",
+        "content_sha256": "15a9a4b66c67aca787c8cc1907ec88240d63743645a249ecc11fc0914c67b580",
+        "article_source_sha256": "30e63554877ae1b7992456c73a0c48b563b5e1cbf054d20a1c646d321acc5311",
+        "article_content_sha256": "a4c6c68124a3fe162b32f17b4a9391e426a04d30b7dae39002d1e7c24d4f5889",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "112005331331",
       "article_id": "24426750334",
       "via": [
@@ -183858,6 +184868,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111171775564355262",
+      "article_id": "24750040813",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅讲述聪明同学因做题枯燥而厌学、沉迷游戏与动漫剪辑等爱好的经历并在[4]处附注，未在正文中展开目标译文关于如何投入真实工作、克服学校异化或以兴趣内驱力成就伟业的具体主张，判 1 级。",
+        "answer_evidence": "越到后面就越厌学，成绩下滑，一头扎进爱好里",
+        "article_evidence": "如何努力工作",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "d19163569129d6f16d911ee79b6ff1b67348d49c6c6f49b3683e5c07e1594206",
+        "content_sha256": "15a9a4b66c67aca787c8cc1907ec88240d63743645a249ecc11fc0914c67b580",
+        "article_source_sha256": "cbd6fe415def46214924a364df6c3c2cf0d501bfdaa7cb864d4d5c95baf872ac",
+        "article_content_sha256": "7b75161ffb20fd49d766d099db335e2448ab32e9ec1a4221e0743728231d6fae",
+        "occurrences": 1
       }
     },
     {
@@ -185146,6 +186184,34 @@
         "archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
         "source_sha256": "7eba5590c4ffb7da5b49508af7aded8c2788009aafe620d91b6294203a8ac5e2",
         "content_sha256": "dc6c19745bd7920526d374aba8aae68cb60685ae8d7d8b84c46468053f0fec4d",
+        "article_source_sha256": "9527dd88f8fc996976d0a8465d55250f86d1c61296deedc78cd0b469c2afb10a",
+        "article_content_sha256": "91749f393251cc325d22367cdf5ca7b637049c11a65fd3ca83ac218f04042547",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2108209325118337484",
+      "article_id": "27405404757",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[2]处提出“要有市场思维，主动远离人多拥挤的赛道，主动选择内卷强度低的路线”，并举小众竞赛、艺考、小语种为例；这实质化用了目标译文关于“人人都认同的好主意已有大量竞争对手深耕、应去被忽视之处寻找机会”的逆共识市场逻辑，属于改述应用而非逐字引用。",
+        "answer_evidence": "一定要有市场思维，主动远离人多拥挤的赛道，主动选择内卷强度低的路线。",
+        "article_evidence": "如果你选择创业方向是人人都认同的好主意，那么必然已有竞争对手在此领域深耕。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "e47c9f890d166eb795bc71a0ed79c91c80db38c402c019e090f828e07653c887",
+        "content_sha256": "b0c245ed01d4248281819eacae9357599737c643c36c14c617675f928963fbe5",
         "article_source_sha256": "9527dd88f8fc996976d0a8465d55250f86d1c61296deedc78cd0b469c2afb10a",
         "article_content_sha256": "91749f393251cc325d22367cdf5ca7b637049c11a65fd3ca83ac218f04042547",
         "occurrences": 1
@@ -190001,6 +191067,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2107073552230905609",
+      "article_id": "1898310783265386924",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在叙述罗素研究数学基础时提及他写成了《数学原理》并在该书名后附注链接；未涉及目标译文关于贵族式一对一辅导与天才培养模式的核心观点，链接标签仅佐证合作著书事实。",
+        "answer_evidence": "最后虽然写成了《数学原理》",
+        "article_evidence": "昔日的天才是如何培养的",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c482fe8919420752dc15b6714b55248697a0af95a460608b0f53e17b91a8ed16",
+        "content_sha256": "57c623983908c54c0f8dbe66a9a16869ee77ad11f5669b5a4bfd39b6fb5e4b86",
+        "article_source_sha256": "23ddadae45faba992ec1eb2c97c2002f2f4c847edb305ee0c2b580bf251f54d6",
+        "article_content_sha256": "e191e0aa33a1164e6e867a947f346b89ec88bddacbf5e3f1ce83cc69ffd8f0a6",
+        "occurrences": 1
       }
     },
     {
@@ -196385,6 +197479,34 @@
       }
     },
     {
+      "answer_id": "2113333881961239035",
+      "article_id": "1946145253959668829",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅以反讽句「在绝对的权威与光环面前，数据的真假只是技术细节」附带参考注释[5]，未展开该译文以是否改变决策作为研究批评标准或论证数据造假危害的主体内容。",
+        "answer_evidence": "在绝对的权威与光环面前，数据的真假只是技术细节",
+        "article_evidence": "即便我们不为某项研究预设特定目的，也能明白为何伪造数据是最恶劣的行径：因为没有任何决策能因采纳伪造数据而变得更好。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "2bf75da860b0d6f3f24bf1b6b601647dc2a1302b5c247dba8f1c3afca5f53433",
+        "content_sha256": "1f34069b473ba70220f9e0f236c4deaafff4411a2f4047968e56f2242bd0c12c",
+        "article_source_sha256": "4471fc1018c1ad7ebbac4e8e731c2562b6c3b11a4841337595975cd453c43e62",
+        "article_content_sha256": "09d812e2ee39eae2610c491d94bd4a09a116b4255e064f672f43780de7f6c2c5",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2070119780477153570",
       "article_id": "1947075686767494393",
       "via": [
@@ -197497,6 +198619,34 @@
       }
     },
     {
+      "answer_id": "2111478622032864538",
+      "article_id": "1962882704082211479",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文前半部分通过[1][2][3][4][7]五处注释系统改写了目标评测对 Alpha School 的介绍与批评，涵盖每天两小时自适应软件与掌握式学习、2 倍速率与自报 MAP 数据局限、四万美元学费、虚拟货币激励以及特许学校扩张受阻等具体内容，未逐字照录原文，判 2 级。",
+        "answer_evidence": "这里没有「全班一起赶进度」这回事，靠的是自适应软件和掌握式学习。系统会摸清每个人的底细，推送难度刚好的内容，你必须把当前知识点掌握到 90% 以上，才能往下学",
+        "article_evidence": "而在「精熟学习法」中，孩子们在完全掌握一个主题之前，是不被允许进入下一个的。如果他们有遗漏，系统会一次又一次地将知识点带回，直到他们掌握为止。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "ccb57cb92edc8545dd7f497ac90c8c8c1f3c4810f90f165531e18231ddb25aae",
+        "article_content_sha256": "02a454766e3f6c065304aa5271b4ec44f4eca85a377b7a19cac1593e583beaef",
+        "occurrences": 5
+      }
+    },
+    {
       "answer_id": "1973813090505205629",
       "article_id": "1963535012742800081",
       "via": [
@@ -197627,6 +198777,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2108209325118337484",
+      "article_id": "1965022698943014730",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文批评人们痴迷“吃得苦中苦方为人上人”和考公内卷，劝人“看开了”并避免沉没成本亏损；未展开目标译文关于“能动性”与“内省”交织、以及被动任由地位竞争代为设定目标损害自主选择的具体概念框架，相关论述仅见于注释标签。",
+        "answer_evidence": "所以我总是劝别人：真正的解脱不是「考上了」，而是「看开了」。",
+        "article_evidence": "关于能动性的思考",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "e47c9f890d166eb795bc71a0ed79c91c80db38c402c019e090f828e07653c887",
+        "content_sha256": "b0c245ed01d4248281819eacae9357599737c643c36c14c617675f928963fbe5",
+        "article_source_sha256": "241849fc86dc64a990eee4f2e071247cb7e0ae4e5169aabfb00e97dd7d272ceb",
+        "article_content_sha256": "521cb5317a3a55e3d69f168aa6eefbbe681a62e58ca3471b3ad7a6bfa13ea5a6",
+        "occurrences": 1
       }
     },
     {
@@ -197848,6 +199026,34 @@
       }
     },
     {
+      "answer_id": "2112958078270423850",
+      "article_id": "1965877098586548169",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在介绍 PubPeer 属于公开、可复核平台时附带参考注释[1]，未涉及或化用该译文关于隐性知识及私有显性知识规模化传播的核心主题。",
+        "answer_evidence": "PubPeer 真正遥遥领先的地方，在于它属于公开、可复核",
+        "article_evidence": "像 Pubpeer 这样的平台，正是试图通过提供一个集中的科研成果评议（通常是批评）数据库，来规模化地传播这类知识。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "4aafe3290475c25b5bbbbd1d6de525aac077d32e1429b86e72fe6e3ccd27683c",
+        "content_sha256": "a9ef8ce889b9c3748e93a4b4391c901bdde9aabcd2a2be552a96e17f1811955d",
+        "article_source_sha256": "a160356d48837073d0570b2759b3d2dd8e158cc1d25d484d54a993198f17780d",
+        "article_content_sha256": "8c9a7ac3b948ad84a451abdc968864c450ff927c12ccbf5303eb82bb052bd01c",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2033687067805357981",
       "article_id": "1966554384348459311",
       "via": [
@@ -198035,6 +199241,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111478622032864538",
+      "article_id": "1967273928855651385",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在说明 Alpha School 用「Guide」取代传统讲课和批改作业的老师时，紧接引用标记[5]实质化用该译文关于学生平时在电脑上自主学习、遇到困难时老师才主动介入提供人力关注的论述，后文亦呼应其两小时学完七八小时内容及传统课堂训练服从的观点。",
+        "answer_evidence": "唯一的任务就是陪在孩子身边，给他们打辅助、做心理疏导。如果哪个孩子卡壳了烦躁了，Guide 就过去拉一把，至于知识怎么灌输，全交给软件系统。",
+        "article_evidence": "大部分时间，学生们都在电脑上学习、看视频、做练习，但只要需要帮助，随时可以求助于老师；一旦遇到困难，老师也会主动介入。整个过程依然投入了大量的人力关注。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "9d5a36b0095e41062f70aa2b883d1d7fed125264ee63c9265e6fd4b175cde4e6",
+        "article_content_sha256": "21fcd00f887520f08659db69d1a4885d4ae24093597c24916d93e28346579ef0",
+        "occurrences": 1
       }
     },
     {
@@ -199356,6 +200590,34 @@
       }
     },
     {
+      "answer_id": "2111823984186729805",
+      "article_id": "1982109644060112752",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在展望学术平台转移到互联网时使用短语「人人都能发文章，人人都能审文章」并附参考注释[6]，未涉及或化用该译文的主体心理学实验及博客/社交平台开放评议论证。",
+        "answer_evidence": "人人都能发文章，人人都能审文章",
+        "article_evidence": "与其如此，你大可以直接在本文的评论区、你自己的博客，或者推特（如果到你读到这里时它还没倒闭的话）上评议这篇论文。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c8367b4656692b4d7c7fe51d1830bcbc1a302766393ad7dde44aea2286af7165",
+        "content_sha256": "86821cccbb73e039a5b9c26165642d922b43c59fb0625d8b8b8e8341e435e805",
+        "article_source_sha256": "a2e80ae0e82d319bb9ccf6af0b09b741bf4cf315558387cfdec53a8ae31917da",
+        "article_content_sha256": "5cacec5ae4e21c86414b47ec9c564e452bb7b9851b38382a35bc6043f13a2859",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2050553071042928939",
       "article_id": "1982416471104721533",
       "via": [
@@ -199746,6 +201008,62 @@
       }
     },
     {
+      "answer_id": "2111823984186729805",
+      "article_id": "1983908490331301204",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在「为什么同行评议在 21 世纪应该被消灭？」一节紧接引用[3][4]实质化用该译文对同行评议的核心批判：严苛评审不仅未能消灭劣质研究反而制造垃圾，且当饭碗系于迎合审稿人时学者会自我审查、回避高风险大问题。",
+        "answer_evidence": "为了防止有人拿着科研经费混日子，为了不让哪怕一篇所谓的烂论文发表出来，学术界建立了一套极其严苛的同行评审和考核制度。结果呢？这套制度不仅没有消灭垃圾，反而制造垃圾。",
+        "article_evidence": "提高严苛度还会加剧最致命的问题：仅仅知道自己的想法必须迎合审稿人口味才有价值，这一认知本身就会扼杀思考。这像重回青春期：做任何事之前，都得先问：「大家会觉得我酷吗？」当饭碗取决于能否产出受欢迎的想法时，你会练就一身自我审查的绝技，严防死守任何怪异或非主流的念头。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c8367b4656692b4d7c7fe51d1830bcbc1a302766393ad7dde44aea2286af7165",
+        "content_sha256": "86821cccbb73e039a5b9c26165642d922b43c59fb0625d8b8b8e8341e435e805",
+        "article_source_sha256": "725f1e2a53e94fcb5c41b0e0716fbca54ac9de04b4d501ff03aee4e583d9a6b9",
+        "article_content_sha256": "47a721f34fc9eb772a04ed73d315b9b23aca8c409d01f6d01c3ccc7847a463f1",
+        "occurrences": 2
+      }
+    },
+    {
+      "answer_id": "2113333881961239035",
+      "article_id": "1983908490331301204",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在反讽「动不动就要求查原始数据」时附带参考注释[4]，全文并未讨论期刊同行评议审稿人不核查原始数据或同行评议失效等该译文论证。",
+        "answer_evidence": "如果人人都像那位教授一样，动不动就要求查原始数据",
+        "article_evidence": "为何审稿人连基本错误和公然欺诈都发现不了？一个原因是，他们几乎从不查看所审论文背后的原始数据，而那里正是错误与欺诈的藏身之所。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "2bf75da860b0d6f3f24bf1b6b601647dc2a1302b5c247dba8f1c3afca5f53433",
+        "content_sha256": "1f34069b473ba70220f9e0f236c4deaafff4411a2f4047968e56f2242bd0c12c",
+        "article_source_sha256": "725f1e2a53e94fcb5c41b0e0716fbca54ac9de04b4d501ff03aee4e583d9a6b9",
+        "article_content_sha256": "47a721f34fc9eb772a04ed73d315b9b23aca8c409d01f6d01c3ccc7847a463f1",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2050553071042928939",
       "article_id": "1984953170284271195",
       "via": [
@@ -199895,6 +201213,90 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111823984186729805",
+      "article_id": "1991088195111237194",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[5]处实质化用该译文关于非正式公开评议优于传统发表前同行评议的核心观点，主张不看头衔、由感兴趣受众和网友评论构成的市场比少数审稿人闭门应付义务的评审更有含金量。",
+        "answer_evidence": "平台算法和爱好者可不管你什么头衔，只看视角够不够犀利，逻辑能不能经得起几万名网友拿着放大镜挑毛病。能经得住全网成百上千条评论的拷打，还依然立得住的观点，它的含金量，难道不比三两个关起门来互相吹捧的审稿人签字画押要高得多？",
+        "article_evidence": "发表前同行评议只是获取反馈的众多方式之一。人们自然会评论自己关心的事物，且出于兴趣的评论远比出于义务的有价值。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c8367b4656692b4d7c7fe51d1830bcbc1a302766393ad7dde44aea2286af7165",
+        "content_sha256": "86821cccbb73e039a5b9c26165642d922b43c59fb0625d8b8b8e8341e435e805",
+        "article_source_sha256": "b0838ff0b9791f0cd4595be119b4bc96220cebaa18bf9fe8dd288175f6b956ff",
+        "article_content_sha256": "d5fbb8b76135778c61645a69b5fcd89311f613d99c85e5250286b87463862fc1",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2112958078270423850",
+      "article_id": "1991088195111237194",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文在建议将 PubPeer 式匿名公开问责机制推广至全社会时附带参考注释[3]，仅在「问责」概念上与该译文所引读者评论呼应，未化用该译文对同行评议或学术等级制的主体论证。",
+        "answer_evidence": "为什么不能把这套「匿名发起 + 可复核 + 永久地址 + 被质疑者必须在同一页面应答」的问责机制往全社会推广呢？",
+        "article_evidence": "我倾向于一个去中心化系统，具备开放评审、开放获取、更强问责等特征。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "4aafe3290475c25b5bbbbd1d6de525aac077d32e1429b86e72fe6e3ccd27683c",
+        "content_sha256": "a9ef8ce889b9c3748e93a4b4391c901bdde9aabcd2a2be552a96e17f1811955d",
+        "article_source_sha256": "b0838ff0b9791f0cd4595be119b4bc96220cebaa18bf9fe8dd288175f6b956ff",
+        "article_content_sha256": "d5fbb8b76135778c61645a69b5fcd89311f613d99c85e5250286b87463862fc1",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2113333881961239035",
+      "article_id": "1991088195111237194",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[3]处及下一段反讽没有院士头衔的普通教授质疑学术领军人物「在讲求辈分、头衔与资源体量的现代学界，简直是倒反天罡」「动摇科研尊卑秩序」，实质化用了该译文关于科学家群体信奉以学位、经费和头衔衡量的学术声望等级秩序的具体论证。",
+        "answer_evidence": "一个连院士帽子都没有的普通教授，居然敢对着高高在上的学术领军人物指点江山，这在讲求辈分、头衔与资源体量的现代学界，简直是倒反天罡！",
+        "article_evidence": "科学家或许自视为平等主义者，因为他们反对基于种族、性别或财富的等级。但他们中许多人，却强烈信奉基于 学术声望 的等级秩序。在他们看来，学位更多、经费更足、头衔更显赫的人，理应高于那些不具备这些的人。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "2bf75da860b0d6f3f24bf1b6b601647dc2a1302b5c247dba8f1c3afca5f53433",
+        "content_sha256": "1f34069b473ba70220f9e0f236c4deaafff4411a2f4047968e56f2242bd0c12c",
+        "article_source_sha256": "b0838ff0b9791f0cd4595be119b4bc96220cebaa18bf9fe8dd288175f6b956ff",
+        "article_content_sha256": "d5fbb8b76135778c61645a69b5fcd89311f613d99c85e5250286b87463862fc1",
+        "occurrences": 1
       }
     },
     {
@@ -201255,6 +202657,62 @@
       }
     },
     {
+      "answer_id": "2108927743928936446",
+      "article_id": "2001299296088262293",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[5]处指出“所谓教育，其实就是教化和托育。学校系统……存在的目的纯粹就是为了看管学生，培养老实听话的劳动力”，实质化用了目标译文关于学校承担非人性化看管/日间监狱功能、灌输观念及训练顺从异化劳动者的核心论证，属于概括改述。",
+        "answer_evidence": "所谓教育，其实就是教化和托育。学校系统，从一开始被设计出来的时候就不是出于什么高尚的目的，它存在的目的纯粹就是为了看管学生，培养老实听话的劳动力。",
+        "article_evidence": "学校的这项任务或功能——看管或监狱功能，即把年轻人隔离起来别碍事的任务——显然 不是 一个人性化的功能。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "54407522b9da213f0083938e3fd9cbf03d12c53928d16b8c0536353663c5940b",
+        "content_sha256": "1926011cbf6634a544f00c9a4a32e9580ed8b40316f073a33f9b09e968bebfcb",
+        "article_source_sha256": "b6e68ebf90a171f99e0626bbf5881be7965a32d3f4d0e32ba396cca52b90c21a",
+        "article_content_sha256": "4ab8024e3d0bc196abd0bb6f2dde6aa517dd13bd876d366d8a07e0923ae213aa",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2109317047222125310",
+      "article_id": "2001299296088262293",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅以「托育」一词概括教师工作的一部分并附[3]处注释，未在正文中展开该章关于学校「看管功能（日间监狱）」将青少年集中看管且与教育使命冲突的具体论述，判 1 级。",
+        "answer_evidence": "教师这份工作的本质是「托育」",
+        "article_evidence": "《自由与超越》第十二章 自相矛盾的学校",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "63f7604f37c79c73ca991b640bd85bc4fc096758206de8c5a7fd552e61d07891",
+        "content_sha256": "70a9e4f2907efc4a5a334b42046131037e944d15402414a79701992c64e13567",
+        "article_source_sha256": "b6e68ebf90a171f99e0626bbf5881be7965a32d3f4d0e32ba396cca52b90c21a",
+        "article_content_sha256": "4ab8024e3d0bc196abd0bb6f2dde6aa517dd13bd876d366d8a07e0923ae213aa",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2011539139250653153",
       "article_id": "2001590481361069060",
       "via": [
@@ -201309,6 +202767,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2112958078270423850",
+      "article_id": "2001590481361069060",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文质疑为何只能指望个别勇士而不能建立健全的学术纠错机制，并在句末附带参考注释[2]，未展开或化用该译文「做第二勇敢的人」及其他改变世界路径的论述。",
+        "answer_evidence": "难道我们就只能指望方舟子、耿同学这样的勇士搞义务劳动？为什么我们不能建立一套健全的学术纠错机制？",
+        "article_evidence": "恶行之所以常常得不到遏制，往往不是因为我们缺少 最勇敢 的人，而是因为我们缺少 第二勇敢 的人——那个听到吹哨人的声音后，也跟着一起吹响哨子的人。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "4aafe3290475c25b5bbbbd1d6de525aac077d32e1429b86e72fe6e3ccd27683c",
+        "content_sha256": "a9ef8ce889b9c3748e93a4b4391c901bdde9aabcd2a2be552a96e17f1811955d",
+        "article_source_sha256": "d364ce34d1d281ef1d213f06886e0ad1f3f39977b02d8be7beb651c9bd83d90b",
+        "article_content_sha256": "7a96390dae72f6d6929b63076cbfdb3e4bf3cab4ffe8e3f08867b0120b96d286",
+        "occurrences": 1
       }
     },
     {
@@ -202557,6 +204043,34 @@
       }
     },
     {
+      "answer_id": "2106708336779456786",
+      "article_id": "2016942052378694248",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文从儿童脑力高效运转时间有限出发，主张下午应留给锻炼与学特长，并未采用目标译文依据联合国《儿童权利公约》第 31 条论述儿童玩耍权及空间/时间/社会认可框架的观点；公约条文仅见于注释标签。",
+        "answer_evidence": "一上午把课学完就够了，下午本该还给孩子去锻炼锻炼，学学特长。",
+        "article_evidence": "儿童的玩耍权",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
+        "article_source_sha256": "2d55daa58d7c64ad74c707be1a2eb0348772ec43a64197d1c92acb3c28aeb703",
+        "article_content_sha256": "4997797db507ff4b809cc4695e171b8702cca934f9cb3dc925761e43b4b4d188",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2024458374239068964",
       "article_id": "2017571209244582554",
       "via": [
@@ -202673,6 +204187,34 @@
         "archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
         "source_sha256": "8ad6c5f3921cdf1642f6f15ffc921db64b4f01d4f4e1c1bacf68a4ed5450c15a",
         "content_sha256": "573b72deb498ba2b7c9ca90e961d29199289aa617d489f631959a9abddd79a42",
+        "article_source_sha256": "23bc050fd026b7398303de64904819b8bcd346de749b4901f8fe42711fc5aaa2",
+        "article_content_sha256": "0fe6eec1c72a0c6a2f16c6b73a5ab6b99b07d5e7fb915a90da5b2a296efab0b3",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2106708336779456786",
+      "article_id": "2017571209244582554",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文只简短提示“这得问问孩子自己的意愿”，未化用目标译文关于信任式、自主支持型（TAS）育儿原则及十一种具体实践的论述；“自主支持”定义仅见于注释标签。",
+        "answer_evidence": "这得问问孩子自己的意愿",
+        "article_evidence": "论如何成为一位信任并支持孩子自主的父母",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "091d820df71ba42c36907e7929bfdc3a45b41edfa18e853a6e163fcabb944095",
+        "content_sha256": "42398474e4dbe50d405cfaa0399910cabaa59942cca6264b825d862deda2ba3b",
         "article_source_sha256": "23bc050fd026b7398303de64904819b8bcd346de749b4901f8fe42711fc5aaa2",
         "article_content_sha256": "0fe6eec1c72a0c6a2f16c6b73a5ab6b99b07d5e7fb915a90da5b2a296efab0b3",
         "occurrences": 1
@@ -203400,6 +204942,34 @@
       }
     },
     {
+      "answer_id": "2111478622032864538",
+      "article_id": "2042928283772249344",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在列举「学校监狱论」代表人物时提及「写《反对教育》的经济学家 Bryan Caplan」并附参考注释[10]，未展开该译文关于能力偏误、文凭信号传递与羊皮纸效应的具体论证。",
+        "answer_evidence": "写《反对教育》的经济学家 Bryan Caplan",
+        "article_evidence": "Bryan Caplan 谈《反对学校教育的理由》",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "02e2f02d18b832c0129bfd606fac4c0424026d3b135f8501cb62d785d4f76826",
+        "article_content_sha256": "526e81049e162cb479281e55c8b25bfe55e3aa121d6fdbbbeb2917b755818f72",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2070119780477153570",
       "article_id": "2044842612071339196",
       "via": [
@@ -203832,6 +205402,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2110024428377601635",
+      "article_id": "2055957959021171732",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文在[3]处讨论「权衡」「前提」等抽象词汇作为思维工具帮助固定概念与产生洞见，而目标译文核心是批判人通过标签词偷渡「夹带内涵」的字典定义谬误；正文未采用该语义谬误论证，关联仅限于注释摘句，判 1 级。",
+        "answer_evidence": "书面语里有大量抽象词汇和概念，「权衡」「前提」「归因」「悖论」……这些词本身就是思维工具",
+        "article_evidence": "夹带内涵",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "177cc445a164b469e8f9e190e97b210ba45f14f285480d02c7f14f9f2de48410",
+        "content_sha256": "530a6bb0715f37d2514015807f3bce7b8eeb701d9787147edacba27a911dbe1a",
+        "article_source_sha256": "b9b3d921a2b9507026ce6814e65d48331a8f3eb58d7338dea499a0ee18c5eda6",
+        "article_content_sha256": "5a62ad77ad8cb8dfbee4e12adc45c26653ce5a928455307c03a3a6e20763e67e",
+        "occurrences": 1
       }
     },
     {
@@ -204441,6 +206039,34 @@
       }
     },
     {
+      "answer_id": "2111103132990169159",
+      "article_id": "2072641951653017056",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[2]处及上下文批评权威媒体打分与小圈子评奖毫无意义，指出不存在放之四海而皆准的客观排名、评委受圈内人情与利益影响；这具体改述了目标译文关于不存在客观美学排名、文化专家受社会与职业压力左右而难以给出真实排名的重要论点，判 2 级。",
+        "answer_evidence": "因为客观上根本就不存在一个放之四海而皆准的排行，有的只是不同阶段不同类型爱好者对不同东西的统计学差异。",
+        "article_evidence": "人们也许希望文学教授和评论家等文化专家能给出真实的质量排名，因此我们至少可以信任经典名录，但这显得很绝望；这类专家受到的社会压力、职业压力等远多于区区下载量。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_2"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "e92b883bc094a691669e78e65e9644706a0238485743261958e90f6fea080734",
+        "content_sha256": "90a4af5a6e6b45571446ae390128c7049e75c62901e7139f51cb2a7bec4884ae",
+        "article_source_sha256": "be93c52c9dc64df925a27736897345ebe88c56e082525b23c79461954bbc3d1e",
+        "article_content_sha256": "96510b034047231cf240782c216ba934bf5f235ac686333dc9b18cbd20e2a430",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2078496122126049847",
       "article_id": "2075516610262184101",
       "via": [
@@ -204514,6 +206140,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2111478622032864538",
+      "article_id": "2078418096335991329",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在提及同类高效自适应学习思路时一句话带过 Math Academy 并附参考注释[6]，未展开该译文中的具体案例或成果细节。",
+        "answer_evidence": "像主打高效自学数学的在线平台 Math Academy 也是类似的思路",
+        "article_evidence": "Joe Liemandt 将 Math Academy 作为 Alpha School 4-12 年级的主要数学课程，并称其为他们取得杰出数学成绩的关键",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "1278ee257ca087a8ce98bb261dd362561e3c44362b4c3fef321e6928b92649cd",
+        "content_sha256": "6bc1506f9626bd221bdb7ebe0d17006ab321d0335e7567e1ecae401fa02c2d87",
+        "article_source_sha256": "b1607e73967a3bfcbe439587626152f1d1482a68e02cbaaa1bb34b14ecc2bbbd",
+        "article_content_sha256": "55d7e58afc664e63d4cfa0214a98719e8bf9d0d9424ca8768db7c8918c46ddb1",
+        "occurrences": 1
       }
     },
     {
@@ -204763,6 +206417,34 @@
       }
     },
     {
+      "answer_id": "2107880591760815494",
+      "article_id": "2082158716124665181",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文先指出一旦 AI 成果无需人类验证，人类“解读 AI”就失去实用意义、在领域内变得无足轻重，随后在[3]处进一步推论 AI 解决数学难题后将顺势接管芯片设计、药物分子设计等前沿科研与工程领域、让人类“下班”；这实质化用了目标译文关于AI沿数学—科学—工程下游推进且无需人类理解的论点，无逐字照录。",
+        "answer_evidence": "而且，既然 AI 能解决最难的数学问题，那么在其它 AI 可以大展身手的前沿领域 ，比如芯片设计、药物分子设计这些，人类也可以准备下班了。",
+        "article_evidence": "AI 会去做前沿数学研究；顺流而下，AI 会利用这些新数学去做前沿科学研究；最后，AI 会利用新科学去做前沿工程落地。没有任何人类需要去理解这其中的任何一个环节",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "bd7b0b2dba75a5e58fb07ebb84718f3ea8392dfd387fcf788d5b0372801c96b8",
+        "content_sha256": "0775beceb93d7aa87f02894e6700600a6b017c73d9845189243a2b55c139c4cc",
+        "article_source_sha256": "a7ff072b77d8eef99b3f0d24e700fe22c2b2245b77c3c00755fe07f84f53d804",
+        "article_content_sha256": "c30927f861d91542785c3c54460d87a8a8a4886b5819070a5b37ca8d247c5aaf",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2083489386616963948",
       "article_id": "2082418101119881430",
       "via": [
@@ -204779,6 +206461,34 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2107880591760815494",
+      "article_id": "2082418101119881430",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文谈的是算力机构接管前沿科研领域后形成“AI 教会”、人们信任并服从“AI 统治”，并未采用目标译文关于 AI 接管工厂、卡车与战争导致普通人失去罢工与物质制衡筹码从而丧失政治权力的核心论证；该物质力量论断仅见于注释标签。",
+        "answer_evidence": "掌握算力的机构最终能顺理成章地接管多数前沿领域",
+        "article_evidence": "当未来不再需要我们",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "bd7b0b2dba75a5e58fb07ebb84718f3ea8392dfd387fcf788d5b0372801c96b8",
+        "content_sha256": "0775beceb93d7aa87f02894e6700600a6b017c73d9845189243a2b55c139c4cc",
+        "article_source_sha256": "81e7cb20fda96f79e52090f37cb4a4e8925b4fff3087c4c9e1dce7b7c2d99a47",
+        "article_content_sha256": "0255b2cfbaf1710382e061445b27de7f17950fbd724c427ec9305bc56b8f1656",
+        "occurrences": 1
       }
     },
     {
@@ -205009,6 +206719,34 @@
       }
     },
     {
+      "answer_id": "2108927743928936446",
+      "article_id": "2085394340784895564",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文通过善良待人、被学生喜欢却不害怕因而无法立威的女教师故事，在[1]处点出“小孩喜欢你，但不害怕你”，结尾又称“在这个系统内，她是那么的，那么的格格不入”；这实质化用了目标译文第十七章关于现行学校体系依赖恐惧权威、极少能容忍以明达仁厚与自然权威执教的教师这一核心观点。",
+        "answer_evidence": "但她一点都不开心，因为她也知道，问题就出在这里：小孩喜欢你，但不害怕你。",
+        "article_evidence": "绝大多数 S-chools 根本不容纳那些基于「自然权威」——信任、爱护与由衷尊重——而非基于恐惧来对待学生的教师。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "54407522b9da213f0083938e3fd9cbf03d12c53928d16b8c0536353663c5940b",
+        "content_sha256": "1926011cbf6634a544f00c9a4a32e9580ed8b40316f073a33f9b09e968bebfcb",
+        "article_source_sha256": "99f09fe5cfb07b5202d32ee54eb9f667aa332a4808be6d4f6d54670f7ab99ed5",
+        "article_content_sha256": "04f4886d94caee67ffc3028a6a462db35aa2b03ef7ea12b65dc72d7967eeba5a",
+        "occurrences": 1
+      }
+    },
+    {
       "answer_id": "2087975068836050418",
       "article_id": "2085795301030478053",
       "via": [
@@ -205107,6 +206845,34 @@
         "archive_tip": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
         "source_sha256": "766dc9f84964aa54b5153e5e2079e2c1c11b03485e8c92422dff0fad561a4e54",
         "content_sha256": "5ddcaab84c77d1664ba8f4a4c611703cc96141a7d97160bce12200701b95cb6f",
+        "article_source_sha256": "450ef2b96a6841f8c895ff1a91f72b01a78ba9b5e1423dd4513d0bddcd8a0bc5",
+        "article_content_sha256": "cd44ef687e80c0cf4617fef15d3b626ffe43bdb7a2ea004d745a79eb379ac5ea",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2107880591760815494",
+      "article_id": "2085795301030478053",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文开篇在“搞不好是人类走向灭亡的开始”处附注该文，仅在宽泛话题层面指向 AI 发展带来人类灭绝风险；未展开或化用目标译文关于效用最大化接管、“魔法”武器、递归自我改进、对齐困难及人类协调弱点等具体风险论证。",
+        "answer_evidence": "这是 2026 年最值得关注的新闻，也是最吓人的新闻，搞不好是人类走向灭亡的开始。",
+        "article_evidence": "AI 灭绝人类风险在即！数学家该如何是好？！",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "bd7b0b2dba75a5e58fb07ebb84718f3ea8392dfd387fcf788d5b0372801c96b8",
+        "content_sha256": "0775beceb93d7aa87f02894e6700600a6b017c73d9845189243a2b55c139c4cc",
         "article_source_sha256": "450ef2b96a6841f8c895ff1a91f72b01a78ba9b5e1423dd4513d0bddcd8a0bc5",
         "article_content_sha256": "cd44ef687e80c0cf4617fef15d3b626ffe43bdb7a2ea004d745a79eb379ac5ea",
         "occurrences": 1
@@ -205251,6 +207017,62 @@
         "reviewer_model": "gpt-6-luna",
         "review_status": "reviewed",
         "reasoning_effort": "max"
+      }
+    },
+    {
+      "answer_id": "2107880591760815494",
+      "article_id": "2103504254212297333",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 1,
+      "classification": {
+        "evidence": "正文仅在发问“人类的评审在这个 AI 时代是否还有继续存在的必要呢？”时附注该访谈，注释摘句谈的是“这两者出错的方式不太一样”；正文紧接着却援引自述旧答主张可用 AI 交叉验证取代人类评审，并未复述或化用阿伦森关于形式化验证漏洞、人类理解仍是数学目标的具体观点。",
+        "answer_evidence": "但问题是：人类的评审在这个 AI 时代是否还有继续存在的必要呢？",
+        "article_evidence": "AI 正在攻克悬而未决数百年的数学难题——对话斯科特·阿伦森",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_1"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "bd7b0b2dba75a5e58fb07ebb84718f3ea8392dfd387fcf788d5b0372801c96b8",
+        "content_sha256": "0775beceb93d7aa87f02894e6700600a6b017c73d9845189243a2b55c139c4cc",
+        "article_source_sha256": "d30906217d8a4fb254febcb3b8a5b368a6c60c8cb57a7f0b37ae552d5570cc2a",
+        "article_content_sha256": "c12cc92b04c7237baa51c20f577a3a122680db35802fedbe94ea25cd4cbed833",
+        "occurrences": 1
+      }
+    },
+    {
+      "answer_id": "2111823984186729805",
+      "article_id": "2103505363291082860",
+      "via": [
+        "zhihu"
+      ],
+      "evidence": [
+        "native_reference"
+      ],
+      "level": 2,
+      "classification": {
+        "evidence": "正文在[1]处及前文实质化用该译文关于 AI 不知疲倦地并行研究、使普通爱好者无需顶层圈子特权即可攻克硬核科研与数学难题的具体论述。",
+        "answer_evidence": "一个普通数学爱好者，只要逻辑在线，并且懂得怎么指挥 AI，一个人就能拉起一支过去只有顶级课题组才养得起的赛博科研团队。",
+        "article_evidence": "但只要这项技术还存在、还能用，那就不光是 AI 公司能解题，任何一个普通人只要调用这些模型，都能解出超出人类极限的硬核科研难题。",
+        "reviewer_model": "gemini-4-neon",
+        "reasoning_effort": "high",
+        "review_status": "reviewed",
+        "reviewer": "citation_review_3"
+      },
+      "archive_evidence": {
+        "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+        "source_sha256": "c8367b4656692b4d7c7fe51d1830bcbc1a302766393ad7dde44aea2286af7165",
+        "content_sha256": "86821cccbb73e039a5b9c26165642d922b43c59fb0625d8b8b8e8341e435e805",
+        "article_source_sha256": "1be932f6351ddad1714390aefe5e7620ab0fe75454ba02907f3f536565c9b852",
+        "article_content_sha256": "6c5dc4084701acb0b96bc7c9f260b36a27ea32d94e40ee0609ac6896767e43c5",
+        "occurrences": 1
       }
     }
   ]

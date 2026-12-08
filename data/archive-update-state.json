@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "archive_commit": "f664db606b780681418869c9723afbe400cc1e9c",
+  "completed_runs": [
+    {
+      "archive_base": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
+      "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+      "counts": {
+        "article": {
+          "added": 30,
+          "manual_decisions": 30
+        },
+        "answer": {
+          "added": 26,
+          "manual_decisions": 26
+        }
+      },
+      "plan_sha256": "0960c6cf8a523ad147c76ffe601ec9adec99cab8c4d34839803dc252156b1fb9",
+      "decisions_sha256": "e91530a8efc03e74df0c1a12cc5a57be07cee940bda05cb43189254b1967ac56",
+      "answer_plan_sha256": "56c4023243a5e75f884deacd6b7d7aadfa967ff2167f0cbdfd3af93af13f7539",
+      "answer_reviews_sha256": "bb2ce5a0506653a524c67a9c13964d9b0fcf9f531cd2ffdbc6ee52ed758b2e90",
+      "article_reference_plan_sha256": "75a9cd1ee747bc170deb7a7057b9ecc6149dfc7710a65758704494a0a059f939",
+      "article_reference_reviews_sha256": "f98b2b19ab68e45ce32d0c74c11adb11a322665456136d6ce71545380e7de375",
+      "outputs_sha256": {
+        "data/answer-references.json": "45e59165e8edf44f82bf00cfc4517dcface5bd9ef27e048389bf46b0015b693a",
+        "data/authors.json": "96e76165a17bb78633818c91be294b71659e1e399480f7259a12f06a84b7d7c2",
+        "data/catalog.json": "46c4104d06074477f57d5e66869211bc429a15fd35639d13253f27aa318ae1ef",
+        "data/keyword-aliases.json": "3ed7398539f37a1b5365d1cd9f3112d00cbbb982208ccdec11fc489ea2bc955b",
+        "data/keyword-normalization-review.json": "104b75ab520a4f7a00038e27cea93e4bd66d5d7d4c13dda38c1088059283d966",
+        "data/keyword-per-article.json": "945a24390fc19a0ba78600a0973a2b4ecaa956869be29c9c2ba20da6c3c5eb5b",
+        "data/keywords.json": "4952b030d60da36fbb6989d4d515edcea0c299585e08a55492e56e2af236f213",
+        "data/missing-zhihu-reference-articles.csv": "ddffa6e330e39d9ac29c32bbdaf94b917aebbef21bee993488db5a3fb62a8d16",
+        "data/missing-zhihu-reference-recheck-20261102-1230.json": "5cfe24b16b7ff1587c50abe724b327e99e3b164e45aeeb03a2cf8087cfca780d",
+        "data/missing-zhihu-reference-recheck-20261103.json": "43e7e91532bd4d59c15175d8fe7d38eff1802acd43bcd03b86a56d4bc7f71da9",
+        "data/missing-zhihu-reference-recheck.json": "e746201f0dcc3211e9ba0022586e0c5de42d9a377ac966454581d1c797516b22",
+        "data/missing-zhihu-reference-review-method.json": "5ec73a745ccb2a2bb80eebae948e928fdf0472066346f870263fe606da1aa39a",
+        "data/missing-zhihu-references.csv": "336fb322f05410717ad0eb80f874901a412d6c779589856f99fd5c95b4b2d128",
+        "data/missing-zhihu-references.json": "367a142821821cd1a0e411fc719a1e618e5ac5c6737db238b460120c8f7f2e0d",
+        "data/original-authors.jsonl": "4583d9adabc1bb6e622f8f9419686288330dacb2a04edd812f126fdb2b45587c",
+        "data/reference-editorial-decisions.json": "992f2cb63b5c95fb36ab2d35136fbb0b436f467f53241d0c08f56a5f62ffd432",
+        "data/references.json": "931147aa394b12b448edea29386e29009567947fa02d10dee5175a5c968fbc48",
+        "data/summary-revisions.json": "b2a02e8c08f04146d12ef732d970bf0dc77d06a89fb2e660250930204645482a",
+        "data/user-corrections.json": "45711ee76ce16d41c0a546a9032e0fd35490057b38780099d0624ca242b71d2c",
+        "data/validation.json": "866510bf336ac82ce50ea0d0be5e471c624da6f0ba008649b8afcedd71e7b121",
+        "docs/missing-zhihu-reference-articles.md": "b43a6388ce27a7b8399e6ccb2dcefb7350675f17198666bd946920f8832ea9b7",
+        "docs/missing-zhihu-reference-recheck-20261102-1230.md": "536f330dfc9be30b87314f441c222461c1776ae52ccbd0222ed479271d1c47eb",
+        "docs/missing-zhihu-reference-recheck-20261103.md": "408e34ae3faaa54a5474c9f719679de63c845e1bb5f5dfa7750e8325c42e0f31",
+        "docs/missing-zhihu-reference-recheck.md": "70243c5cb1792332b832e0551df5bd2400c195aabf2f315eb652d777a20ee145",
+        "index.html": "09241eaca580c9c815c1709ed477a56a9b7512b6065be525b0f6076e9fa3574b"
+      }
+    }
+  ]
+}

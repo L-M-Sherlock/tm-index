@@ -1,29 +1,29 @@
 {
   "metadata": {
     "schema_version": 1,
-    "nodes": 2187,
-    "edges": 13824,
-    "link_occurrences": 28596,
+    "nodes": 2216,
+    "edges": 14020,
+    "link_occurrences": 28862,
     "link_records_examined": 63718,
     "self_links_ignored": 2380,
-    "nodes_with_outgoing": 1929,
-    "nodes_with_incoming": 1910,
+    "nodes_with_outgoing": 1952,
+    "nodes_with_incoming": 1940,
     "method_edge_counts": {
       "archive": 4,
-      "original": 7629,
-      "zhihu": 13579
+      "original": 7657,
+      "zhihu": 13769
     },
     "method_occurrence_counts": {
       "archive": 4,
-      "original": 11034,
-      "zhihu": 17558
+      "original": 11077,
+      "zhihu": 17781
     },
     "source_url_exact_keys": 1977,
     "source_url_collision_keys": 24,
     "ambiguous_original_links": 736,
     "direct_links_to_nontranslations": 727,
-    "missing_zhihu_reference_candidates": 243,
-    "articles_with_missing_zhihu_references": 167,
+    "missing_zhihu_reference_candidates": 249,
+    "articles_with_missing_zhihu_references": 172,
     "methodology": [
       "Unwrap link.zhihu.com redirects and match Zhihu/archive article IDs directly.",
       "Include Zhihu native reference annotations via sup[data-draft-type=reference][data-url], using data-text as the citation label.",
@@ -48,12 +48,12 @@
       }
     ],
     "live_public_verification": {
-      "scope_articles": 2187,
+      "scope_articles": 2216,
       "verified_articles": 2119,
-      "unverified_articles": 68,
+      "unverified_articles": 97,
       "earliest_checked_at": "2026-10-27T10:31:13.387383+00:00",
       "latest_checked_at": "2026-10-28T04:00:57.374660+00:00",
-      "archive_only_articles": 68,
+      "archive_only_articles": 97,
       "updated_public_articles": 120,
       "unverified_behavior": "new articles use archive snapshot; no live reread is claimed"
     },
@@ -84,6 +84,48 @@
       "direct_edges_added": 172,
       "direct_occurrences_added": 188,
       "scope": "仅补新增译文相关的知乎直链、存档直链和知乎原生引用注释。既有边保留历史来源；原文链接匹配及回答引用记录沿用既有版本。"
+    },
+    "incremental_article_reference_scan": {
+      "archive_base": "61c5129d1a7807bcd4f8bd22af095b9fb0de46a0",
+      "archive_tip": "f664db606b780681418869c9723afbe400cc1e9c",
+      "plan_sha256": "75a9cd1ee747bc170deb7a7057b9ecc6149dfc7710a65758704494a0a059f939",
+      "reviews_sha256": "f98b2b19ab68e45ce32d0c74c11adb11a322665456136d6ce71545380e7de375",
+      "changed_sources": 29,
+      "new_article_ids": [
+        "2103449171722346550",
+        "2106451351161066922",
+        "2106767857329750359",
+        "2107145796508456536",
+        "2107492954214495209",
+        "2107818403939479826",
+        "2107909121223692297",
+        "2108170705774830728",
+        "2108218071651464179",
+        "2108511357586904649",
+        "2108859905746669866",
+        "2109243056910250575",
+        "2109319058726326420",
+        "2109595755858113267",
+        "2109983054987109469",
+        "2110137435258615704",
+        "2110140402917560982",
+        "2110357676672693662",
+        "2110681624304154133",
+        "2110699184965808944",
+        "2110739422257992518",
+        "2110741885228672958",
+        "2111100123178717343",
+        "2111409638595900631",
+        "2112128034862011757",
+        "2112457031269597573",
+        "2112458912213514176",
+        "2113206093014946046",
+        "2113286276535283727"
+      ],
+      "direct_pairs_added": 190,
+      "direct_pairs_removed": 0,
+      "original_candidates_reviewed": 30,
+      "edges_sha256": "a610b0d8d38466a479a95dc29bcbcb39e10e8a579f4b1a17c5621889afb1fb1b"
     }
   },
   "ambiguous_examples": [
@@ -227900,6 +227942,23 @@
       "occurrences": 2
     },
     {
+      "source_id": "1979846755966276606",
+      "target_id": "2110741885228672958",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "这世上充满了无用功"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule"
+      ],
+      "occurrences": 1
+    },
+    {
       "source_id": "1980214879676826291",
       "target_id": "1977499258614749010",
       "via": [
@@ -229463,6 +229522,23 @@
         "https://zhuanlan.zhihu.com/p/2074931779975255127"
       ],
       "occurrences": 2
+    },
+    {
+      "source_id": "1994481037204553840",
+      "target_id": "2108170705774830728",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "自私"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//www.readthesequences.com/Fake-Morality"
+      ],
+      "occurrences": 1
     },
     {
       "source_id": "1994704480931948124",
@@ -237900,6 +237976,23 @@
       "occurrences": 2
     },
     {
+      "source_id": "2019518093127349449",
+      "target_id": "2110741885228672958",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "局部最优陷阱"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule"
+      ],
+      "occurrences": 1
+    },
+    {
       "source_id": "2019791395712448412",
       "target_id": "1919436287145927324",
       "via": [
@@ -242748,6 +242841,23 @@
         "https://zhuanlan.zhihu.com/p/2040752225060902476"
       ],
       "occurrences": 2
+    },
+    {
+      "source_id": "2037246808632586458",
+      "target_id": "2103449171722346550",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "这里"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//neelnanda.io/top-posts"
+      ],
+      "occurrences": 1
     },
     {
       "source_id": "2037661439368942685",
@@ -257367,6 +257477,23 @@
       "occurrences": 6
     },
     {
+      "source_id": "2082834419400840891",
+      "target_id": "2110741885228672958",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "这个世界充满了白费的功夫"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule"
+      ],
+      "occurrences": 1
+    },
+    {
       "source_id": "2082842114623280600",
       "target_id": "2081817774511473162",
       "via": [
@@ -264980,6 +265107,306 @@
       "occurrences": 1
     },
     {
+      "source_id": "2103449171722346550",
+      "target_id": "19422901183",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "如何有效教学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/19422901183"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "1979846755966276606",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "学会如何学习"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1979846755966276606",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/34-learning"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2015376714889462429",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "利他主义于我何意味",
+        "关于利他主义的博文"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2015376714889462429",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/8-altruism"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2019065981343904145",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "论拖延——塑造你未来行动的艺术"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2019065981343904145",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-24-on-procrastination-the-art-of-shaping-your-future-actions"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2019518093127349449",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "关于「余裕」",
+        "关于「余裕」——给兴奋留出空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2019518093127349449",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/38-slack"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2033918355795652984",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "成为一个真正的实干家"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2033918355795652984",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/become-a-person-who-actually-does-things"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2034334521475192075",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "过一种让你真正兴奋的生活"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2034334521475192075",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-11-live-a-life-you-feel-excited-about"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2037246808632586458",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "你的标准太高了"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2037246808632586458",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/35-standards"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2040752225060902476",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "寻找上行风险"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2040752225060902476",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/33-upside-risk"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2059936154183587504",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "如何从对话中学习"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2059936154183587504",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-5-how-to-learn-from-conversations"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2082136281266627335",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "论系统——过一种零意志力的生活"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2082136281266627335",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-19-on-systems-living-a-life-of-zero-willpower"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2082834419400840891",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "论反思"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2082834419400840891",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/39-reflection"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2101707679865610468",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "在社交中采取主动",
+        "掌握社交主动权"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2101707679865610468",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-23-taking-social-initiative"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2103137394409084260",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "优化意味着什么"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2103137394409084260",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-9-what-it-means-to-optimise"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2103449171722346550",
+      "target_id": "2110741885228672958",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "这个世界充满了无用功"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110741885228672958",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-22-the-8020-rule"
+      ],
+      "occurrences": 2
+    },
+    {
       "source_id": "2103533031562789005",
       "target_id": "2064365098970436713",
       "via": [
@@ -266047,6 +266474,3040 @@
       ],
       "source_urls": [
         "https://zhuanlan.zhihu.com/p/2105722277195206942"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2106451351161066922",
+      "target_id": "2106089851644801112",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "「技术解释」的技术解释"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106089851644801112"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2106451351161066922",
+      "target_id": "2106767857329750359",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "目的：导言"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106767857329750359"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2106451351161066922",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2106451351161066922",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2106767857329750359",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2106767857329750359",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2106767857329750359",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "目的：导言"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106767857329750359"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2107492954214495209",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "不（光）是为了快乐"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107492954214495209"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2107818403939479826",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假自私"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107818403939479826"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2108170705774830728",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假道德"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108170705774830728"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2108511357586904649",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假效用函数"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108511357586904649"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2108859905746669866",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "分离操纵杆谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108859905746669866"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2109243056910250575",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "AI 设计之梦"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109243056910250575"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107145796508456536",
+      "target_id": "2109595755858113267",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义心智的设计空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109595755858113267"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2033339338453423814",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "超常刺激与西方文明的崩溃"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2033339338453423814"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2033339867837494056",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "尔为神碎"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2033339867837494056"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2041847079815926006",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "终极价值与工具价值"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2041847079815926006"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2107492954214495209",
+      "target_id": "2107818403939479826",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假自私"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107818403939479826"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107818403939479826",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107818403939479826",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107818403939479826",
+      "target_id": "2107492954214495209",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "不（光）是为了快乐"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107492954214495209"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2107818403939479826",
+      "target_id": "2108170705774830728",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假道德"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108170705774830728"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108170705774830728",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108170705774830728",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108170705774830728",
+      "target_id": "2107818403939479826",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假自私"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107818403939479826"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108170705774830728",
+      "target_id": "2108511357586904649",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假效用函数"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108511357586904649"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "23207691441",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "规避你信念中的真正弱点"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/23207691441"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "25143636684",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "动机性停止和动机性继续"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/25143636684"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "26272313205",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假辩白"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/26272313205"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "1935633364460766155",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "从虚构证据中归纳：一种逻辑谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1935633364460766155"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "1944524199331870200",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "暂缓提出解决方案"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1944524199331870200"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "1961358134401564985",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "情感死亡螺旋"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1961358134401564985"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2012214916648546322",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "关于好奇心的冥想"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2012214916648546322"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2023844708217037671",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假的优化标准"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2023844708217037671"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2024140315104134225",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "适者生存，而非“最”者生存"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2024140315104134225"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2025180672604554190",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "进化心理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2025180672604554190"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2041482530356979365",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "人工加法智能"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2041482530356979365"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2041847079815926006",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "终极价值与工具价值"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2041847079815926006"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2044842612071339196",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "迷失的目的"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2044842612071339196"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2108170705774830728",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假道德"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108170705774830728"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2108511357586904649",
+      "target_id": "2108859905746669866",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "分离操纵杆谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108859905746669866"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2025180672604554190",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "进化心理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2025180672604554190"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2035445062407025237",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "穿着滑稽戏服的人类"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2035445062407025237"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2061380437788865753",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "作为心智画笔抓手的词语"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2061380437788865753"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2108511357586904649",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假效用函数"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108511357586904649"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2108859905746669866",
+      "target_id": "2109243056910250575",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "AI 设计之梦"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109243056910250575"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "25143636684",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "动机性停止和动机性继续"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/25143636684"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2044078958304563764",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "拟人化的乐观"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2044078958304563764"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2054686580703498406",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "设置你的敏感词"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2054686580703498406"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2054864033602393512",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "用实质代替符号"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2054864033602393512"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2062240524812260000",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "词语可能出错的 37 种方式"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2062240524812260000"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2075547593489306122",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "还原论",
+        "还原论的精妙技艺"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2075547593489306122",
+        "https://link.zhihu.com/?target=https%3A//www.readthesequences.com/Reductionism"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2076671696141079223",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假的还原"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2076671696141079223"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2108859905746669866",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "分离操纵杆谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108859905746669866"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2109243056910250575",
+      "target_id": "2109595755858113267",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义心智的设计空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109595755858113267"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2039426087529207646",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "机器中的幽灵"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2039426087529207646"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2048702726998061622",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "相似性聚类"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2048702726998061622"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2056323453402231148",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "「根据定义」的争论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2056323453402231148"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2107145796508456536",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "虚假偏好"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107145796508456536"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2109243056910250575",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "AI 设计之梦"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109243056910250575"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109595755858113267",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2106767857329750359",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "目的：导言"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106767857329750359"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2109595755858113267",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义心智的设计空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109595755858113267"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2110357676672693662",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "递归辩护触底之处"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110357676672693662"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2110681624304154133",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "我所说的「反思」"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110681624304154133"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2110699184965808944",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "没有放之四海皆令人折服的论证"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110699184965808944"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2110739422257992518",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生来便在运转之中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110739422257992518"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2111409638595900631",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "把鹅卵石堆成正确的堆"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2111409638595900631"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2112457031269597573",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "二元词与一元词"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112457031269597573"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2112458912213514176",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "如果没有道德，你会做什么？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112458912213514176"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2113206093014946046",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "文章"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2113206093014946046"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2109983054987109469",
+      "target_id": "2113286276535283727",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "难道无论什么都有可能是「正当」的吗？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2113286276535283727"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "827900306",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "灰色谬误（一极管谬误）"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/827900306"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "4958428326",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "愚蠢的反面并非智慧"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/4958428326"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2017209895406035933",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "一位陌生的神祇"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2017209895406035933"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2025180672604554190",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "进化心理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2025180672604554190"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2066458642388465462",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "普适定律"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2066458642388465462"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2069478246668939394",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "热力学第二定律与认知引擎"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2069478246668939394"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2070084674295279996",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "永动机信念"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2070084674295279996"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2072623513647714847",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "错误的问题"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2072623513647714847"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2096646046239683603",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "退相干是简洁的"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2096646046239683603"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2106089851644801112",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "「技术解释」的技术解释"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106089851644801112"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2109595755858113267",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义心智的设计空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109595755858113267"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2110357676672693662",
+      "target_id": "2110681624304154133",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "我所说的「反思」"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110681624304154133"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2011104623788836422",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "怀疑的正确用法"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2011104623788836422"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2012214916648546322",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "关于好奇心的冥想"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2012214916648546322"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2098066369656968761",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生活在多世界中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2098066369656968761"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2110357676672693662",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "递归辩护触底之处"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110357676672693662"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2110681624304154133",
+      "target_id": "2110699184965808944",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "没有放之四海皆令人折服的论证"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110699184965808944"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2039426087529207646",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "机器中的幽灵"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2039426087529207646"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2073383390892537693",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "心智投射谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2073383390892537693"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2086845319023694081",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "先验"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2086845319023694081"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2108511357586904649",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假效用函数"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108511357586904649"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2109595755858113267",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义心智的设计空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109595755858113267"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2110681624304154133",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "我所说的「反思」"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110681624304154133"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110699184965808944",
+      "target_id": "2110739422257992518",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生来便在运转之中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110739422257992518"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110739422257992518",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110739422257992518",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110739422257992518",
+      "target_id": "2110699184965808944",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "没有放之四海皆令人折服的论证"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110699184965808944"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110739422257992518",
+      "target_id": "2111409638595900631",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "把鹅卵石堆成正确的堆"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2111409638595900631"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "19422901183",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "如何有效教学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/19422901183"
+      ],
+      "occurrences": 3
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2015376714889462429",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "利他主义于我何意味"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2015376714889462429"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2019518093127349449",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "关于「余裕」——给兴奋留出空间",
+        "余裕和松弛感的重要性",
+        "论余裕——给热情留下空间"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2019518093127349449",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/38-slack"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2033918355795652984",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "成为一个真正的实干家",
+        "主观能动性",
+        "真正付诸行动的人"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2033918355795652984",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/become-a-person-who-actually-does-things"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2034334521475192075",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "过一种让你真正兴奋的生活",
+        "振奋",
+        "内在动机",
+        "寻找内在动力"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2034334521475192075",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-11-live-a-life-you-feel-excited-about"
+      ],
+      "occurrences": 6
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2059936154183587504",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "如何从对话中学习",
+        "社交技能",
+        "这里",
+        "问问对方真正令你兴奋的话题",
+        "认真倾听"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2059936154183587504",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-5-how-to-learn-from-conversations"
+      ],
+      "occurrences": 8
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2082136281266627335",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "论系统——过一种零意志力的生活",
+        "系统",
+        "建立良好的系统"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2082136281266627335",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-19-on-systems-living-a-life-of-zero-willpower"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2103137394409084260",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "优化意味着什么",
+        "危险藏于天真优化",
+        "什么是取得最优的真正含义",
+        "加以优化",
+        "什么才叫优化"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2103137394409084260",
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/blog/mini-blog-post-9-what-it-means-to-optimise"
+      ],
+      "occurrences": 8
+    },
+    {
+      "source_id": "2110741885228672958",
+      "target_id": "2103449171722346550",
+      "via": [
+        "original"
+      ],
+      "match_quality": [
+        "exact"
+      ],
+      "link_texts": [
+        "这里"
+      ],
+      "source_urls": [
+        "https://link.zhihu.com/?target=https%3A//www.neelnanda.io/top-posts"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111100123178717343",
+      "target_id": "2084713113593685293",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "太阳虽大，但超级智能绝不会施舍给地球一丝阳光。面对这种军备竞赛的死局，唯一称得上解决方案的路径，必须是一份具备极强制约束力的全球国际公约，以雷霆万钧之势在物理上彻底扼杀全球任何角落的全部 ASI 研发项目。"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2084713113593685293"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111100123178717343",
+      "target_id": "2085795301030478053",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "AI 灭绝人类风险在即！数学家该如何是好？！。从历史上看，许多武器历来都是易攻难守。随着越来越多的「魔法」被发现，其中某些类型很可能会具有极端的攻防不对称性。"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2085795301030478053"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111100123178717343",
+      "target_id": "2103504852005536288",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "AI 拥有不依赖体验的理解力。既然迟早有人会抢先动手，他们就觉得自己困在了这场竞赛里。正因如此，你才会看到 AI 公司里有那么多员工和高管主动请求政府监管，盼着政府介入，因为他们真的很想放慢脚步。"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2103504852005536288"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111100123178717343",
+      "target_id": "2105667379665572156",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "可能的未来。最显而易见的生物风险，就是恐怖组织利用 AI 制造生物武器。但即便没有任何人主观上想制造生物武器，我们也照样可能落得同样的下场：某个由政府出资、完全合法合规的官方实验室，在对某种病原体进行「功能获得性研究」时，完全可能因为一次意外而引爆全球大流行病。"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2105667379665572156"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111100123178717343",
+      "target_id": "2110137435258615704",
+      "via": [
+        "original",
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct",
+        "exact"
+      ],
+      "link_texts": [
+        "哪种未来？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110137435258615704",
+        "https://link.zhihu.com/?target=https%3A//michaelnotebook.com/whichfuture/index.html"
+      ],
+      "occurrences": 4
+    },
+    {
+      "source_id": "2111409638595900631",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111409638595900631",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111409638595900631",
+      "target_id": "2110739422257992518",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生来便在运转之中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110739422257992518"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2111409638595900631",
+      "target_id": "2112457031269597573",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "二元词与一元词"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112457031269597573"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2051788159038576630",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "争论定义"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2051788159038576630"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2054686580703498406",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "设置你的敏感词"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2054686580703498406"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2061943119130661690",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "变量问题谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2061943119130661690"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2073383390892537693",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "心智投射谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2073383390892537693"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2111409638595900631",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "把鹅卵石堆成正确的堆"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2111409638595900631"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112457031269597573",
+      "target_id": "2112458912213514176",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "如果没有道德，你会做什么？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112458912213514176"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "1927818329978013693",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "缓存思想"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1927818329978013693"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "2098724373855204531",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "量子非实在论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2098724373855204531"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "2112457031269597573",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "二元词与一元词"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112457031269597573"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2112458912213514176",
+      "target_id": "2113206093014946046",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "改变你的元伦理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2113206093014946046"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "1946143276831859011",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "起源谬误"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1946143276831859011"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "1961358134401564985",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "情感死亡螺旋"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1961358134401564985"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "1998695537822683388",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "任何主义都想自立为教"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/1998695537822683388"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2014408522499130459",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "留条退路"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2014408522499130459"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2025180672604554190",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "进化心理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2025180672604554190"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2074465305397572622",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "解释清楚与解释消除"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2074465305397572622"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2078121541808697394",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "区区现实中的喜悦"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2078121541808697394"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2098066369656968761",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生活在多世界中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2098066369656968761"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2107818403939479826",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假自私"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2107818403939479826"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2108170705774830728",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "假道德"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2108170705774830728"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2110357676672693662",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "递归辩护触底之处"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110357676672693662"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2110681624304154133",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "我所说的「反思」"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110681624304154133"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2110699184965808944",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "没有放之四海皆令人折服的论证"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110699184965808944"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2110739422257992518",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "生来便在运转之中"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110739422257992518"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2112458912213514176",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "如果没有道德，你会做什么？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2112458912213514176"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113206093014946046",
+      "target_id": "2113286276535283727",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "难道无论什么都有可能是「正当」的吗？"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2113286276535283727"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "827867683",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "谦逊的恰当用法"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/827867683"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "23207691441",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "规避你信念中的真正弱点"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/23207691441"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2046571422441649104",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "毒芹的寓言"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2046571422441649104"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2091826482167522750",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "广义反僵尸原则"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2091826482167522750"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2106451351161066922",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "第五卷：区区善良"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2106451351161066922"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2109983054987109469",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "价值理论"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2109983054987109469"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2110357676672693662",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "递归辩护触底之处"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110357676672693662"
+      ],
+      "occurrences": 2
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2110699184965808944",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "没有放之四海皆令人折服的论证"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2110699184965808944"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source_id": "2113286276535283727",
+      "target_id": "2113206093014946046",
+      "via": [
+        "zhihu"
+      ],
+      "match_quality": [
+        "direct"
+      ],
+      "link_texts": [
+        "改变你的元伦理学"
+      ],
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2113206093014946046"
       ],
       "occurrences": 1
     }

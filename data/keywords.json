@@ -49,14 +49,14 @@
   },
   {
     "keyword": "内在动机",
-    "count": 67
-  },
-  {
-    "keyword": "学习内驱力",
-    "count": 65
+    "count": 68
   },
   {
     "keyword": "创造力",
+    "count": 66
+  },
+  {
+    "keyword": "学习内驱力",
     "count": 65
   },
   {
@@ -113,7 +113,7 @@
   },
   {
     "keyword": "教学设计",
-    "count": 48
+    "count": 49
   },
   {
     "keyword": "记忆卡片",
@@ -124,15 +124,15 @@
     "count": 45
   },
   {
+    "keyword": "人工智能",
+    "count": 44
+  },
+  {
     "keyword": "工作记忆",
-    "count": 42
+    "count": 43
   },
   {
     "keyword": "知识管理",
-    "count": 41
-  },
-  {
-    "keyword": "人工智能",
     "count": 41
   },
   {
@@ -141,7 +141,7 @@
   },
   {
     "keyword": "认知负荷",
-    "count": 38
+    "count": 39
   },
   {
     "keyword": "标准化考试",
@@ -169,11 +169,11 @@
   },
   {
     "keyword": "元认知",
-    "count": 34
+    "count": 35
   },
   {
     "keyword": "自由意志主义",
-    "count": 34
+    "count": 35
   },
   {
     "keyword": "教育改革",
@@ -208,6 +208,10 @@
     "count": 29
   },
   {
+    "keyword": "理性",
+    "count": 29
+  },
+  {
     "keyword": "创造性工作",
     "count": 28
   },
@@ -237,6 +241,10 @@
   },
   {
     "keyword": "长期记忆",
+    "count": 27
+  },
+  {
+    "keyword": "AI对齐",
     "count": 26
   },
   {
@@ -256,15 +264,15 @@
     "count": 24
   },
   {
+    "keyword": "概念理解",
+    "count": 24
+  },
+  {
     "keyword": "数学学习",
     "count": 23
   },
   {
-    "keyword": "概念理解",
-    "count": 23
-  },
-  {
-    "keyword": "理性",
+    "keyword": "还原论",
     "count": 23
   },
   {
@@ -280,11 +288,15 @@
     "count": 22
   },
   {
-    "keyword": "注意力",
-    "count": 21
+    "keyword": "理性思维",
+    "count": 22
   },
   {
-    "keyword": "理性思维",
+    "keyword": "物理主义",
+    "count": 22
+  },
+  {
+    "keyword": "注意力",
     "count": 21
   },
   {
@@ -300,14 +312,6 @@
     "count": 21
   },
   {
-    "keyword": "物理主义",
-    "count": 20
-  },
-  {
-    "keyword": "还原论",
-    "count": 20
-  },
-  {
     "keyword": "可理解输入",
     "count": 20
   },
@@ -320,11 +324,15 @@
     "count": 20
   },
   {
-    "keyword": "儿童自主性",
-    "count": 19
+    "keyword": "自主性",
+    "count": 20
   },
   {
-    "keyword": "自主性",
+    "keyword": "大型语言模型",
+    "count": 20
+  },
+  {
+    "keyword": "儿童自主性",
     "count": 19
   },
   {
@@ -336,7 +344,7 @@
     "count": 19
   },
   {
-    "keyword": "大型语言模型",
+    "keyword": "人工智能安全",
     "count": 19
   },
   {
@@ -345,10 +353,6 @@
   },
   {
     "keyword": "隐性知识",
-    "count": 18
-  },
-  {
-    "keyword": "AI对齐",
     "count": 18
   },
   {
@@ -408,6 +412,10 @@
     "count": 16
   },
   {
+    "keyword": "进化心理学",
+    "count": 16
+  },
+  {
     "keyword": "学校改革",
     "count": 15
   },
@@ -445,7 +453,11 @@
   },
   {
     "keyword": "生产力",
-    "count": 14
+    "count": 15
+  },
+  {
+    "keyword": "组块",
+    "count": 15
   },
   {
     "keyword": "强制学习",
@@ -460,10 +472,6 @@
     "count": 14
   },
   {
-    "keyword": "组块",
-    "count": 14
-  },
-  {
     "keyword": "理性主义",
     "count": 14
   },
@@ -473,6 +481,10 @@
   },
   {
     "keyword": "社会化",
+    "count": 14
+  },
+  {
+    "keyword": "认识论",
     "count": 14
   },
   {
@@ -516,6 +528,14 @@
     "count": 13
   },
   {
+    "keyword": "自然选择",
+    "count": 13
+  },
+  {
+    "keyword": "死记硬背",
+    "count": 13
+  },
+  {
     "keyword": "教育公平",
     "count": 12
   },
@@ -524,23 +544,11 @@
     "count": 12
   },
   {
-    "keyword": "自然选择",
-    "count": 12
-  },
-  {
     "keyword": "教育政策",
     "count": 12
   },
   {
-    "keyword": "认识论",
-    "count": 12
-  },
-  {
     "keyword": "动机",
-    "count": 12
-  },
-  {
-    "keyword": "进化心理学",
     "count": 12
   },
   {
@@ -564,19 +572,15 @@
     "count": 12
   },
   {
-    "keyword": "死记硬背",
-    "count": 12
-  },
-  {
     "keyword": "知识组织",
     "count": 12
   },
   {
-    "keyword": "人工智能安全",
+    "keyword": "外在动机",
     "count": 12
   },
   {
-    "keyword": "外在动机",
+    "keyword": "合理化",
     "count": 12
   },
   {
@@ -632,6 +636,14 @@
     "count": 11
   },
   {
+    "keyword": "自我反思",
+    "count": 11
+  },
+  {
+    "keyword": "道德哲学",
+    "count": 11
+  },
+  {
     "keyword": "教育不平等",
     "count": 10
   },
@@ -653,10 +665,6 @@
   },
   {
     "keyword": "职业发展",
-    "count": 10
-  },
-  {
-    "keyword": "合理化",
     "count": 10
   },
   {
@@ -708,12 +716,16 @@
     "count": 10
   },
   {
-    "keyword": "自我反思",
+    "keyword": "强化学习",
     "count": 10
   },
   {
-    "keyword": "强化学习",
-    "count": 9
+    "keyword": "神经网络",
+    "count": 10
+  },
+  {
+    "keyword": "奥卡姆剃刀",
+    "count": 10
   },
   {
     "keyword": "语言输出",
@@ -725,10 +737,6 @@
   },
   {
     "keyword": "证据",
-    "count": 9
-  },
-  {
-    "keyword": "神经网络",
     "count": 9
   },
   {
@@ -804,8 +812,16 @@
     "count": 9
   },
   {
-    "keyword": "奥卡姆剃刀",
-    "count": 8
+    "keyword": "拖延",
+    "count": 9
+  },
+  {
+    "keyword": "有效利他主义",
+    "count": 9
+  },
+  {
+    "keyword": "价值观",
+    "count": 9
   },
   {
     "keyword": "课堂教学",
@@ -821,10 +837,6 @@
   },
   {
     "keyword": "口语练习",
-    "count": 8
-  },
-  {
-    "keyword": "拖延",
     "count": 8
   },
   {
@@ -948,10 +960,6 @@
     "count": 8
   },
   {
-    "keyword": "有效利他主义",
-    "count": 8
-  },
-  {
     "keyword": "社交网络",
     "count": 8
   },
@@ -961,6 +969,14 @@
   },
   {
     "keyword": "科学推理",
+    "count": 8
+  },
+  {
+    "keyword": "心智投射谬误",
+    "count": 8
+  },
+  {
+    "keyword": "通用人工智能",
     "count": 8
   },
   {
@@ -1160,6 +1176,34 @@
     "count": 7
   },
   {
+    "keyword": "哲学僵尸",
+    "count": 7
+  },
+  {
+    "keyword": "知识共享",
+    "count": 7
+  },
+  {
+    "keyword": "行动选择",
+    "count": 7
+  },
+  {
+    "keyword": "语义网络",
+    "count": 7
+  },
+  {
+    "keyword": "伦理学",
+    "count": 7
+  },
+  {
+    "keyword": "人工智能风险",
+    "count": 7
+  },
+  {
+    "keyword": "价值理论",
+    "count": 7
+  },
+  {
     "keyword": "贫困",
     "count": 6
   },
@@ -1172,23 +1216,11 @@
     "count": 6
   },
   {
-    "keyword": "哲学僵尸",
-    "count": 6
-  },
-  {
     "keyword": "学校选择",
     "count": 6
   },
   {
     "keyword": "界面设计",
-    "count": 6
-  },
-  {
-    "keyword": "心智投射谬误",
-    "count": 6
-  },
-  {
-    "keyword": "知识共享",
     "count": 6
   },
   {
@@ -1229,10 +1261,6 @@
   },
   {
     "keyword": "反馈循环",
-    "count": 6
-  },
-  {
-    "keyword": "行动选择",
     "count": 6
   },
   {
@@ -1281,10 +1309,6 @@
   },
   {
     "keyword": "教育科技",
-    "count": 6
-  },
-  {
-    "keyword": "道德哲学",
     "count": 6
   },
   {
@@ -1412,10 +1436,6 @@
     "count": 6
   },
   {
-    "keyword": "语义网络",
-    "count": 6
-  },
-  {
     "keyword": "非线性阅读",
     "count": 6
   },
@@ -1425,10 +1445,6 @@
   },
   {
     "keyword": "科学史",
-    "count": 6
-  },
-  {
-    "keyword": "通用人工智能",
     "count": 6
   },
   {
@@ -1448,19 +1464,39 @@
     "count": 6
   },
   {
-    "keyword": "伦理学",
-    "count": 5
-  },
-  {
-    "keyword": "学习自主权",
-    "count": 5
-  },
-  {
     "keyword": "心智哲学",
-    "count": 5
+    "count": 6
   },
   {
     "keyword": "科学传播",
+    "count": 6
+  },
+  {
+    "keyword": "语义学",
+    "count": 6
+  },
+  {
+    "keyword": "宗教",
+    "count": 6
+  },
+  {
+    "keyword": "元素交互性",
+    "count": 6
+  },
+  {
+    "keyword": "利他主义",
+    "count": 6
+  },
+  {
+    "keyword": "超级智能",
+    "count": 6
+  },
+  {
+    "keyword": "超级人工智能",
+    "count": 6
+  },
+  {
+    "keyword": "学习自主权",
     "count": 5
   },
   {
@@ -1481,10 +1517,6 @@
   },
   {
     "keyword": "定义争论",
-    "count": 5
-  },
-  {
-    "keyword": "语义学",
     "count": 5
   },
   {
@@ -1532,19 +1564,11 @@
     "count": 5
   },
   {
-    "keyword": "宗教",
-    "count": 5
-  },
-  {
     "keyword": "自由游戏",
     "count": 5
   },
   {
     "keyword": "个人自主",
-    "count": 5
-  },
-  {
-    "keyword": "价值观",
     "count": 5
   },
   {
@@ -1609,10 +1633,6 @@
   },
   {
     "keyword": "解题示例效应",
-    "count": 5
-  },
-  {
-    "keyword": "元素交互性",
     "count": 5
   },
   {
@@ -1744,7 +1764,27 @@
     "count": 5
   },
   {
-    "keyword": "人工智能风险",
+    "keyword": "幸福感",
+    "count": 5
+  },
+  {
+    "keyword": "反思",
+    "count": 5
+  },
+  {
+    "keyword": "贝叶斯理性",
+    "count": 5
+  },
+  {
+    "keyword": "拟人化",
+    "count": 5
+  },
+  {
+    "keyword": "道德责任",
+    "count": 5
+  },
+  {
+    "keyword": "先验概率",
     "count": 5
   },
   {
@@ -1868,10 +1908,6 @@
     "count": 4
   },
   {
-    "keyword": "幸福感",
-    "count": 4
-  },
-  {
     "keyword": "NREM睡眠",
     "count": 4
   },
@@ -1928,10 +1964,6 @@
     "count": 4
   },
   {
-    "keyword": "利他主义",
-    "count": 4
-  },
-  {
     "keyword": "游戏障碍",
     "count": 4
   },
@@ -1949,10 +1981,6 @@
   },
   {
     "keyword": "可探索解释",
-    "count": 4
-  },
-  {
-    "keyword": "反思",
     "count": 4
   },
   {
@@ -2200,10 +2228,6 @@
     "count": 4
   },
   {
-    "keyword": "超级智能",
-    "count": 4
-  },
-  {
     "keyword": "社会心理学",
     "count": 4
   },
@@ -2228,11 +2252,95 @@
     "count": 4
   },
   {
-    "keyword": "贝叶斯理性",
+    "keyword": "量子计算",
     "count": 4
   },
   {
-    "keyword": "量子计算",
+    "keyword": "思想实验",
+    "count": 4
+  },
+  {
+    "keyword": "自然主义",
+    "count": 4
+  },
+  {
+    "keyword": "心智",
+    "count": 4
+  },
+  {
+    "keyword": "概念澄清",
+    "count": 4
+  },
+  {
+    "keyword": "语言哲学",
+    "count": 4
+  },
+  {
+    "keyword": "预测",
+    "count": 4
+  },
+  {
+    "keyword": "逻辑推理",
+    "count": 4
+  },
+  {
+    "keyword": "道德判断",
+    "count": 4
+  },
+  {
+    "keyword": "行动力",
+    "count": 4
+  },
+  {
+    "keyword": "工具理性",
+    "count": 4
+  },
+  {
+    "keyword": "政府监管",
+    "count": 4
+  },
+  {
+    "keyword": "超人类主义",
+    "count": 4
+  },
+  {
+    "keyword": "贝叶斯主义",
+    "count": 4
+  },
+  {
+    "keyword": "效用函数",
+    "count": 4
+  },
+  {
+    "keyword": "归纳推理",
+    "count": 4
+  },
+  {
+    "keyword": "终极价值",
+    "count": 4
+  },
+  {
+    "keyword": "享乐主义",
+    "count": 4
+  },
+  {
+    "keyword": "AI生存风险",
+    "count": 4
+  },
+  {
+    "keyword": "AI治理",
+    "count": 4
+  },
+  {
+    "keyword": "系列目录",
+    "count": 4
+  },
+  {
+    "keyword": "元伦理学",
+    "count": 4
+  },
+  {
+    "keyword": "道德直觉",
     "count": 4
   },
   {
@@ -2264,10 +2372,6 @@
     "count": 3
   },
   {
-    "keyword": "思想实验",
-    "count": 3
-  },
-  {
     "keyword": "智能爆炸",
     "count": 3
   },
@@ -2285,10 +2389,6 @@
   },
   {
     "keyword": "心身问题",
-    "count": 3
-  },
-  {
-    "keyword": "拟人化",
     "count": 3
   },
   {
@@ -2324,10 +2424,6 @@
     "count": 3
   },
   {
-    "keyword": "自然主义",
-    "count": 3
-  },
-  {
     "keyword": "模糊容忍",
     "count": 3
   },
@@ -2348,10 +2444,6 @@
     "count": 3
   },
   {
-    "keyword": "心智",
-    "count": 3
-  },
-  {
     "keyword": "组织设计",
     "count": 3
   },
@@ -2360,19 +2452,11 @@
     "count": 3
   },
   {
-    "keyword": "概念澄清",
-    "count": 3
-  },
-  {
     "keyword": "用户需求",
     "count": 3
   },
   {
     "keyword": "产品迭代",
-    "count": 3
-  },
-  {
-    "keyword": "语言哲学",
     "count": 3
   },
   {
@@ -2396,10 +2480,6 @@
     "count": 3
   },
   {
-    "keyword": "预测",
-    "count": 3
-  },
-  {
     "keyword": "生物钟",
     "count": 3
   },
@@ -2408,19 +2488,11 @@
     "count": 3
   },
   {
-    "keyword": "逻辑推理",
-    "count": 3
-  },
-  {
     "keyword": "成本效益",
     "count": 3
   },
   {
     "keyword": "教育软件",
-    "count": 3
-  },
-  {
-    "keyword": "道德判断",
     "count": 3
   },
   {
@@ -2433,10 +2505,6 @@
   },
   {
     "keyword": "自我提升",
-    "count": 3
-  },
-  {
-    "keyword": "行动力",
     "count": 3
   },
   {
@@ -2576,10 +2644,6 @@
     "count": 3
   },
   {
-    "keyword": "工具理性",
-    "count": 3
-  },
-  {
     "keyword": "政治意识形态",
     "count": 3
   },
@@ -2708,10 +2772,6 @@
     "count": 3
   },
   {
-    "keyword": "政府监管",
-    "count": 3
-  },
-  {
     "keyword": "资源配置",
     "count": 3
   },
@@ -2833,10 +2893,6 @@
   },
   {
     "keyword": "筛选牌组",
-    "count": 3
-  },
-  {
-    "keyword": "道德责任",
     "count": 3
   },
   {
@@ -3092,23 +3148,11 @@
     "count": 3
   },
   {
-    "keyword": "先验概率",
-    "count": 3
-  },
-  {
     "keyword": "目标管理",
     "count": 3
   },
   {
     "keyword": "科学模型",
-    "count": 3
-  },
-  {
-    "keyword": "超人类主义",
-    "count": 3
-  },
-  {
-    "keyword": "贝叶斯主义",
     "count": 3
   },
   {
@@ -3121,7 +3165,47 @@
   },
   {
     "keyword": "期望效用",
-    "count": 2
+    "count": 3
+  },
+  {
+    "keyword": "递归自我改进",
+    "count": 3
+  },
+  {
+    "keyword": "基准测试",
+    "count": 3
+  },
+  {
+    "keyword": "因果推理",
+    "count": 3
+  },
+  {
+    "keyword": "优化过程",
+    "count": 3
+  },
+  {
+    "keyword": "深度学习",
+    "count": 3
+  },
+  {
+    "keyword": "情感死亡螺旋",
+    "count": 3
+  },
+  {
+    "keyword": "市场失灵",
+    "count": 3
+  },
+  {
+    "keyword": "反思连贯性",
+    "count": 3
+  },
+  {
+    "keyword": "信息压缩",
+    "count": 3
+  },
+  {
+    "keyword": "生活优化",
+    "count": 3
   },
   {
     "keyword": "编程语言",
@@ -3280,22 +3364,6 @@
     "count": 2
   },
   {
-    "keyword": "递归自我改进",
-    "count": 2
-  },
-  {
-    "keyword": "基准测试",
-    "count": 2
-  },
-  {
-    "keyword": "超级人工智能",
-    "count": 2
-  },
-  {
-    "keyword": "效用函数",
-    "count": 2
-  },
-  {
     "keyword": "工程风险",
     "count": 2
   },
@@ -3389,10 +3457,6 @@
   },
   {
     "keyword": "认知不确定性",
-    "count": 2
-  },
-  {
-    "keyword": "因果推理",
     "count": 2
   },
   {
@@ -3516,10 +3580,6 @@
     "count": 2
   },
   {
-    "keyword": "归纳推理",
-    "count": 2
-  },
-  {
     "keyword": "学习效果",
     "count": 2
   },
@@ -3552,10 +3612,6 @@
     "count": 2
   },
   {
-    "keyword": "终极价值",
-    "count": 2
-  },
-  {
     "keyword": "知识缺口",
     "count": 2
   },
@@ -3565,14 +3621,6 @@
   },
   {
     "keyword": "神经优化",
-    "count": 2
-  },
-  {
-    "keyword": "优化过程",
-    "count": 2
-  },
-  {
-    "keyword": "深度学习",
     "count": 2
   },
   {
@@ -3876,10 +3924,6 @@
     "count": 2
   },
   {
-    "keyword": "情感死亡螺旋",
-    "count": 2
-  },
-  {
     "keyword": "暴力",
     "count": 2
   },
@@ -4009,10 +4053,6 @@
   },
   {
     "keyword": "决策心理",
-    "count": 2
-  },
-  {
-    "keyword": "市场失灵",
     "count": 2
   },
   {
@@ -4205,10 +4245,6 @@
   },
   {
     "keyword": "纵向研究",
-    "count": 2
-  },
-  {
-    "keyword": "价值理论",
     "count": 2
   },
   {
@@ -4413,10 +4449,6 @@
   },
   {
     "keyword": "价值体系",
-    "count": 2
-  },
-  {
-    "keyword": "享乐主义",
     "count": 2
   },
   {
@@ -5352,14 +5384,6 @@
     "count": 2
   },
   {
-    "keyword": "AI生存风险",
-    "count": 2
-  },
-  {
-    "keyword": "AI治理",
-    "count": 2
-  },
-  {
     "keyword": "热力学",
     "count": 2
   },
@@ -5464,6 +5488,94 @@
     "count": 2
   },
   {
+    "keyword": "认知机制",
+    "count": 2
+  },
+  {
+    "keyword": "政策倡议",
+    "count": 2
+  },
+  {
+    "keyword": "主观体验",
+    "count": 2
+  },
+  {
+    "keyword": "局部最优",
+    "count": 2
+  },
+  {
+    "keyword": "贝叶斯定理",
+    "count": 2
+  },
+  {
+    "keyword": "变量问题谬误",
+    "count": 2
+  },
+  {
+    "keyword": "知识蒸馏",
+    "count": 2
+  },
+  {
+    "keyword": "二八定律",
+    "count": 2
+  },
+  {
+    "keyword": "无损压缩",
+    "count": 2
+  },
+  {
+    "keyword": "规模不敏感",
+    "count": 2
+  },
+  {
+    "keyword": "道德虚无主义",
+    "count": 2
+  },
+  {
+    "keyword": "囚徒困境",
+    "count": 2
+  },
+  {
+    "keyword": "起源谬误",
+    "count": 2
+  },
+  {
+    "keyword": "人类价值",
+    "count": 2
+  },
+  {
+    "keyword": "计算模型",
+    "count": 2
+  },
+  {
+    "keyword": "动机性停止",
+    "count": 2
+  },
+  {
+    "keyword": "理性论证",
+    "count": 2
+  },
+  {
+    "keyword": "相对主义",
+    "count": 2
+  },
+  {
+    "keyword": "乌托邦",
+    "count": 2
+  },
+  {
+    "keyword": "价值对齐",
+    "count": 2
+  },
+  {
+    "keyword": "生物安全",
+    "count": 2
+  },
+  {
+    "keyword": "循环论证",
+    "count": 2
+  },
+  {
     "keyword": "计算机安全",
     "count": 1
   },
@@ -5556,10 +5668,6 @@
     "count": 1
   },
   {
-    "keyword": "反思连贯性",
-    "count": 1
-  },
-  {
     "keyword": "贝叶斯认识论",
     "count": 1
   },
@@ -5608,10 +5716,6 @@
     "count": 1
   },
   {
-    "keyword": "认知机制",
-    "count": 1
-  },
-  {
     "keyword": "神经元",
     "count": 1
   },
@@ -5653,10 +5757,6 @@
   },
   {
     "keyword": "目标对齐",
-    "count": 1
-  },
-  {
-    "keyword": "政策倡议",
     "count": 1
   },
   {
@@ -6128,10 +6228,6 @@
     "count": 1
   },
   {
-    "keyword": "主观体验",
-    "count": 1
-  },
-  {
     "keyword": "文化生产",
     "count": 1
   },
@@ -6336,10 +6432,6 @@
     "count": 1
   },
   {
-    "keyword": "局部最优",
-    "count": 1
-  },
-  {
     "keyword": "贪心选择",
     "count": 1
   },
@@ -6377,10 +6469,6 @@
   },
   {
     "keyword": "经营成本",
-    "count": 1
-  },
-  {
-    "keyword": "贝叶斯定理",
     "count": 1
   },
   {
@@ -6453,10 +6541,6 @@
   },
   {
     "keyword": "对抗鲁棒性",
-    "count": 1
-  },
-  {
-    "keyword": "变量问题谬误",
     "count": 1
   },
   {
@@ -7205,10 +7289,6 @@
   },
   {
     "keyword": "二阶不确定性",
-    "count": 1
-  },
-  {
-    "keyword": "知识蒸馏",
     "count": 1
   },
   {
@@ -8216,10 +8296,6 @@
     "count": 1
   },
   {
-    "keyword": "二八定律",
-    "count": 1
-  },
-  {
     "keyword": "社交参与",
     "count": 1
   },
@@ -8364,23 +8440,11 @@
     "count": 1
   },
   {
-    "keyword": "无损压缩",
-    "count": 1
-  },
-  {
     "keyword": "算法与数据",
     "count": 1
   },
   {
-    "keyword": "信息压缩",
-    "count": 1
-  },
-  {
     "keyword": "艺术理论",
-    "count": 1
-  },
-  {
-    "keyword": "规模不敏感",
     "count": 1
   },
   {
@@ -8976,10 +9040,6 @@
     "count": 1
   },
   {
-    "keyword": "道德虚无主义",
-    "count": 1
-  },
-  {
     "keyword": "规范性判断",
     "count": 1
   },
@@ -9113,10 +9173,6 @@
   },
   {
     "keyword": "投资风险",
-    "count": 1
-  },
-  {
-    "keyword": "囚徒困境",
     "count": 1
   },
   {
@@ -9305,10 +9361,6 @@
   },
   {
     "keyword": "中文译文",
-    "count": 1
-  },
-  {
-    "keyword": "起源谬误",
     "count": 1
   },
   {
@@ -10612,10 +10664,6 @@
     "count": 1
   },
   {
-    "keyword": "人类价值",
-    "count": 1
-  },
-  {
     "keyword": "小人谬误",
     "count": 1
   },
@@ -10956,10 +11004,6 @@
     "count": 1
   },
   {
-    "keyword": "计算模型",
-    "count": 1
-  },
-  {
     "keyword": "个性化训练",
     "count": 1
   },
@@ -11025,10 +11069,6 @@
   },
   {
     "keyword": "持续产出",
-    "count": 1
-  },
-  {
-    "keyword": "动机性停止",
     "count": 1
   },
   {
@@ -11193,10 +11233,6 @@
   },
   {
     "keyword": "潜能",
-    "count": 1
-  },
-  {
-    "keyword": "理性论证",
     "count": 1
   },
   {
@@ -11725,10 +11761,6 @@
   },
   {
     "keyword": "观点批评",
-    "count": 1
-  },
-  {
-    "keyword": "相对主义",
     "count": 1
   },
   {
@@ -16592,10 +16624,6 @@
     "count": 1
   },
   {
-    "keyword": "乌托邦",
-    "count": 1
-  },
-  {
     "keyword": "专家沟通",
     "count": 1
   },
@@ -17096,10 +17124,6 @@
     "count": 1
   },
   {
-    "keyword": "价值对齐",
-    "count": 1
-  },
-  {
     "keyword": "伦理与宗教",
     "count": 1
   },
@@ -17268,14 +17292,6 @@
     "count": 1
   },
   {
-    "keyword": "生活优化",
-    "count": 1
-  },
-  {
-    "keyword": "生物安全",
-    "count": 1
-  },
-  {
     "keyword": "真诚沟通",
     "count": 1
   },
@@ -17341,10 +17357,6 @@
   },
   {
     "keyword": "稀缺证据",
-    "count": 1
-  },
-  {
-    "keyword": "系列目录",
     "count": 1
   },
   {
@@ -17421,6 +17433,66 @@
   },
   {
     "keyword": "黑洞信息",
+    "count": 1
+  },
+  {
+    "keyword": "假还原论",
+    "count": 1
+  },
+  {
+    "keyword": "分离操纵杆谬误",
+    "count": 1
+  },
+  {
+    "keyword": "利己主义",
+    "count": 1
+  },
+  {
+    "keyword": "双重用途技术",
+    "count": 1
+  },
+  {
+    "keyword": "广义心智",
+    "count": 1
+  },
+  {
+    "keyword": "心智设计空间",
+    "count": 1
+  },
+  {
+    "keyword": "条件反射",
+    "count": 1
+  },
+  {
+    "keyword": "柯里化",
+    "count": 1
+  },
+  {
+    "keyword": "生存风险",
+    "count": 1
+  },
+  {
+    "keyword": "翻译",
+    "count": 1
+  },
+  {
+    "keyword": "胡特奖",
+    "count": 1
+  },
+  {
+    "keyword": "脆弱世界假说",
+    "count": 1
+  },
+  {
+    "keyword": "虚假偏好",
+    "count": 1
+  },
+  {
+    "keyword": "趣味理论",
+    "count": 1
+  },
+  {
+    "keyword": "连贯外推意志",
     "count": 1
   }
 ]
