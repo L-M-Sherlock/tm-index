@@ -18,7 +18,7 @@
 
 prepare 同时按正文长度均衡生成分工文件，默认六组 writer 和两组 reviewer。代理按分工逐篇阅读并保存进度。新一轮使用新的 WORK 和 RUN，保留既有审阅目录以供追溯。
 
-为新增译文补首稿时，先在隔离副本中核验新增目录条目，暂用空摘要。用 `prepare --blind-review --min-body-chars 1 --select-article-ids-file IDS.json` 固定新增 ID 清单。`--reviewer-count` 可为盲读运行配置 1～6 名独立复核者，默认为 2 名。双方仍先独立阅读全文并保存提纲，旧稿初判记录为无既有摘要。整批验收通过后，用 `apply --work-dir WORK` 生成目录和审阅历史，再将核验过的完整结果同步到正式工作区。
+为新增译文补首稿时，先在隔离副本中核验新增目录条目，暂用空摘要。用 `prepare --blind-review --min-body-chars 1 --select-article-ids-file IDS.json` 固定新增 ID 清单。`--reviewer-count` 可为盲读运行配置 1～6 名独立复核者，默认为 2 名。双方仍先独立阅读全文并保存提纲，旧稿初判记录为无既有摘要。整批验收通过后，用 `apply --work-dir WORK` 生成目录和审阅历史，再将核验过的完整结果同步到正式工作区。由 Gemini 编排的新批次默认对齐既有 `gpt-6-luna` 成本档位：写作与独立复核子代理统一使用 Gemini 4 Hydrogen（`flash` 档），`prepare` 显式传入 `--model gemini-4-hydrogen --primary-actor Gemini主代理` 与实际 `--reasoning-effort`，如实记录实际调用模型与主代理身份。
 
 分配同时固定在 manifest 中，check 核对每个角色的唯一归属、分配文件和结果中报告的代理身份。实际代理实例及模型配置由主代理的编排记录保证，文件自报身份不能单独证明代理独立性。
 

@@ -20,6 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "gpt-6-luna"
 EFFORT = "max"
+PRIMARY_ACTOR = "Codex主代理"
+ORCHESTRATOR = "Codex orchestration"
 TRANSITION_BASELINE = "previous-catalog.json"
 CHECKPOINT_ORDER_NOTE = "Checkpoint time records the first observed file bytes only; it does not prove prior blind-reading order."
 SOURCE_SPEC = importlib.util.spec_from_file_location("summary_sources", Path(__file__).with_name("summary_sources.py"))
@@ -95,6 +97,34 @@ def validate_model_config(manifest):
     for item in manifest["articles"]:
         require(model_config(item) == config, f"{item['id']}: model configuration differs from manifest")
     return config
+
+
+def _valid_label(value, label, *, actor_prefix=None):
+    require(isinstance(value, str) and bool(value.strip()) and value == value.strip()
+            and "/" not in value and "\\" not in value and ".." not in value,
+            f"Invalid {label}")
+    if actor_prefix is not None:
+        require(re.fullmatch(rf"{re.escape(actor_prefix)}_(?:writer|reviewer)_[0-9]+", value) is None,
+                f"{label} cannot collide with worker actor names")
+    return value
+
+
+def primary_actor(manifest):
+    if "primary_actor" not in manifest:
+        return PRIMARY_ACTOR
+    return _valid_label(manifest["primary_actor"], "primary_actor",
+                        actor_prefix=manifest.get("actor_prefix"))
+
+
+def orchestrator_label(manifest):
+    if "orchestrator" in manifest:
+        return _valid_label(manifest["orchestrator"], "orchestrator")
+    primary = primary_actor(manifest)
+    if primary == PRIMARY_ACTOR:
+        return ORCHESTRATOR
+    if primary.endswith("主代理") and len(primary) > 3:
+        return f"{primary[:-3]} orchestration"
+    return f"{primary} orchestration"
 
 
 def _validate_reviewer_count(count):
@@ -176,8 +206,9 @@ def _validate_format_corrections(work, manifest, owners):
         require(not manifest.get("initial_point_repairs"), "Approved initial point repairs have no format-correction logs")
         return [], {}
     items = {item["id"]: item for item in manifest["articles"]}
+    primary = primary_actor(manifest)
     valid_actors = (set(owners["writer"].values()) | set(owners["reviewer"].values())
-                    | set(manifest.get("assignments", {}).get("reviewer", {})) | {"Codex主代理"})
+                    | set(manifest.get("assignments", {}).get("reviewer", {})) | {primary})
     approved_point_repairs = {}
     for repair in manifest.get("initial_point_repairs", []):
         require(isinstance(repair, dict), "Invalid initial_point_repairs entry")
@@ -239,7 +270,7 @@ def _validate_format_corrections(work, manifest, owners):
                 role = "writer" if actor in owners["writer"].values() else "reviewer" if actor in owners["reviewer"].values() else None
                 require(parts[1] == actor and role is not None, f"{log_path.name}: actor does not own {relative}")
             if parts[0] == "adjudications":
-                require(actor == "Codex主代理", f"{log_path.name}: only the primary agent may correct adjudications")
+                require(actor == primary, f"{log_path.name}: only the primary agent may correct adjudications")
             if parts[0] == "requests":
                 require(actor in {owners["writer"].get(article_id), owners["reviewer"].get(article_id)},
                         f"{log_path.name}: request correction is not from an assigned reader")
@@ -250,7 +281,7 @@ def _validate_format_corrections(work, manifest, owners):
                                      and transfer.get("to") == actor)
                 require(owners[role].get(article_id) == actor or owns_final_review,
                         f"{log_path.name}: actor does not own {relative}")
-            elif actor != "Codex主代理" and parts[0] not in {"outlines", "requests"}:
+            elif actor != primary and parts[0] not in {"outlines", "requests"}:
                 require(actor in valid_actors, f"{log_path.name}: invalid actor for {relative}")
             frozen_path = parts[0] in {"outlines", "reviewer-outlines", "initial", "reviewer-initial"}
             aliases.setdefault(relative, set()).update((before_hash, after_hash))
@@ -522,7 +553,7 @@ def _validate_reviewer_reassignments(work, manifest, owners):
             adjudication_path = Path(work) / "adjudications" / (article_id + ".json")
             require(adjudication_path.exists()
                     and file_hash(adjudication_path) == record.get("adjudication_sha256")
-                    and read_json(adjudication_path).get("decider") == "Codex主代理",
+                    and read_json(adjudication_path).get("decider") == primary_actor(manifest),
                     f"{article_id}: reassigned reviewer disagreement needs primary adjudication")
         require(not (Path(work) / "outlines" / old / (article_id + ".json")).exists(),
                 f"{article_id}: archived reviewer outline still assigned")
@@ -576,10 +607,10 @@ def _validate_checkpoint_indices(work, manifest, owners, format_hash_aliases):
                     f"{article_id}: checkpoint reviewer actor is not assigned")
             return f"reviewers/{article_id}.json"
         if role == "adjudication":
-            require(actor == "Codex主代理", f"{article_id}: checkpoint adjudication actor is invalid")
+            require(actor == primary_actor(manifest), f"{article_id}: checkpoint adjudication actor is invalid")
             return f"adjudications/{article_id}.json"
         if role == "format-corrections":
-            require(actor in set(owners["writer"].values()) | set(owners["reviewer"].values()) | {"Codex主代理"},
+            require(actor in set(owners["writer"].values()) | set(owners["reviewer"].values()) | {primary_actor(manifest)},
                     "Checkpoint format-correction actor is invalid")
             return f"format-corrections/{actor}.json"
         if role == "draft-revisions":
@@ -587,7 +618,7 @@ def _validate_checkpoint_indices(work, manifest, owners, format_hash_aliases):
                     "Checkpoint draft-revision actor is invalid")
             return f"draft-revisions/{actor}.json"
         if role == "primary-acceptance":
-            require(actor == "Codex主代理" and article_id == "run", "Checkpoint primary-acceptance identity is invalid")
+            require(actor == primary_actor(manifest) and article_id == "run", "Checkpoint primary-acceptance identity is invalid")
             return "primary-acceptance.json"
         require(False, f"Unknown checkpoint role: {role}")
 
@@ -804,11 +835,15 @@ def _prepare_legacy(root, source_dir, source_manifest, work, run_id, revision_da
 def prepare(root, source_dir, source_manifest, work, run_id, revision_date, minimum, chunk_chars=6000, *,
             max_body_chars=None, recovery_dir=None, reuse_audit=None, actor_prefix="long", blind_review=False,
             model=MODEL, reasoning_effort=EFFORT, require_bound_primary_review=False, article_ids=None,
-            reviewer_count=2, source_transition_from=None, audit_file=None, reuse_audit_run=None):
+            reviewer_count=2, source_transition_from=None, audit_file=None, reuse_audit_run=None,
+            primary_actor_name=None, orchestrator=None):
     """Prepare a fresh review run, retaining the original positional legacy interface."""
     _require_private_work(root, work)
     config = model_config({"model": model, "reasoning_effort": reasoning_effort})
     _validate_reviewer_count(reviewer_count)
+    require(isinstance(actor_prefix, str) and re.fullmatch(r"[A-Za-z0-9-]+", actor_prefix) is not None, "Invalid actor_prefix")
+    primary = _valid_label(primary_actor_name, "primary_actor", actor_prefix=actor_prefix) if primary_actor_name is not None else None
+    orch = _valid_label(orchestrator, "orchestrator") if orchestrator is not None else None
     require(reviewer_count == 2 or blind_review, "A custom reviewer count requires blind_review")
     require(not require_bound_primary_review or blind_review, "Bound primary review requires blind_review")
     require(article_ids is None or blind_review, "Selecting article IDs requires blind_review")
@@ -819,6 +854,7 @@ def prepare(root, source_dir, source_manifest, work, run_id, revision_date, mini
     extended = (max_body_chars is not None or recovery_dir is not None or reuse_audit is not None or reuse_audit_run is not None
                 or actor_prefix != "long" or blind_review)
     if not extended:
+        require(primary is None and orch is None, "Custom primary actor/orchestrator requires blind_review or extended mode")
         return _prepare_legacy(root, source_dir, source_manifest, work, run_id, revision_date, minimum, chunk_chars,
                                **config)
 
@@ -827,7 +863,6 @@ def prepare(root, source_dir, source_manifest, work, run_id, revision_date, mini
     require(minimum > 0, "min_body_chars must be positive")
     require(max_body_chars is None or max_body_chars > minimum, "max_body_chars must exceed min_body_chars")
     require(bool(run_id.strip()), "run_id must not be empty")
-    require(isinstance(actor_prefix, str) and re.fullmatch(r"[A-Za-z0-9-]+", actor_prefix) is not None, "Invalid actor_prefix")
     date.fromisoformat(revision_date)
     require(not work.exists() or (work.is_dir() and not any(work.iterdir())), "Fresh empty work directory required")
     catalog = read_json(root / "data/catalog.json")
@@ -842,6 +877,10 @@ def prepare(root, source_dir, source_manifest, work, run_id, revision_date, mini
                 "min_body_chars": minimum, "max_body_chars": max_body_chars, "chunk_chars": chunk_chars,
                 **config, "actor_prefix": actor_prefix,
                 "blind_review": bool(blind_review), "articles": [], "preserve_files": preserve_files(root)}
+    if primary is not None and primary != PRIMARY_ACTOR:
+        manifest["primary_actor"] = primary
+    if orch is not None:
+        manifest["orchestrator"] = orch
     if article_ids is not None:
         manifest["selected_article_ids"] = [row["id"] for row in selected]
     if blind_review:
@@ -1039,8 +1078,8 @@ def _validate_request(request, item, writer_initial_path, reviewer_initial_path,
 
 def _validate_fresh_adjudication(adjudication, item, body, writer_initial, reviewer_initial,
                                  writer_initial_path, reviewer_initial_path, writer_outline, reviewer_outline,
-                                 writer_initial_hashes=(), reviewer_initial_hashes=()):
-    require(adjudication.get("id") == item["id"] and adjudication.get("decider") == "Codex主代理",
+                                 writer_initial_hashes=(), reviewer_initial_hashes=(), primary=PRIMARY_ACTOR):
+    require(adjudication.get("id") == item["id"] and adjudication.get("decider") == primary,
             f"{item['id']}: invalid primary adjudication identity")
     require(adjudication.get("writer_initial_sha256") in set(writer_initial_hashes) | {file_hash(writer_initial_path)}
             and adjudication.get("reviewer_initial_sha256") in set(reviewer_initial_hashes) | {file_hash(reviewer_initial_path)},
@@ -1082,8 +1121,8 @@ def _validate_fresh_adjudication(adjudication, item, body, writer_initial, revie
     return adjudication, corrections_by_key
 
 
-def _validate_reuse_adjudication(adjudication, item, body, prior_entry, require_quote=True):
-    require(adjudication.get("id") == item["id"] and adjudication.get("decider") == "Codex主代理",
+def _validate_reuse_adjudication(adjudication, item, body, prior_entry, require_quote=True, primary=PRIMARY_ACTOR):
+    require(adjudication.get("id") == item["id"] and adjudication.get("decider") == primary,
             f"{item['id']}: invalid primary adjudication identity")
     require(adjudication.get("reused_audit_entry_sha256") == canonical_hash(prior_entry),
             f"{item['id']}: reuse adjudication refers to a stale prior entry")
@@ -1274,7 +1313,8 @@ def validate_blind_reviewer(review, outline, outline_path, item, body, initial=N
 
 def validate_final_reviewer_transfer(work, transfer, owners, item, body, writer, review,
                                      prior_outline, prior_outline_path, prior_initial, prior_initial_path,
-                                     excluded_prior=(), expected_old_verdict=None, *, reviewer_count=2):
+                                     excluded_prior=(), expected_old_verdict=None, *, reviewer_count=2,
+                                     primary=PRIMARY_ACTOR):
     """Validate a genuinely new blind reader while retaining the original old-draft judgment."""
     article_id = item["id"]
     original = owners["reviewer"][article_id]
@@ -1321,7 +1361,7 @@ def validate_final_reviewer_transfer(work, transfer, owners, item, body, writer,
     validate_initial(initial, outline, outline_path, replacement, item, body)
     if initial["verdict"] != expected_old_verdict:
         decision = transfer.get("new_initial_adjudication", {})
-        require(decision.get("decider") == "Codex主代理"
+        require(decision.get("decider") == primary
                 and decision.get("initial_sha256") == file_hash(initial_path)
                 and decision.get("final_old_verdict") == expected_old_verdict,
                 f"{article_id}: transferred reviewer disagreement is not adjudicated")
@@ -1608,6 +1648,7 @@ def _check_blind(root, work, allow_incomplete=False, selected_ids=None, publishe
     manifest = read_json(work / "manifest.json")
     require(manifest.get("blind_review") is True, "Invalid blind-review manifest")
     validate_model_config(manifest)
+    primary = primary_actor(manifest)
     date.fromisoformat(manifest["revision_date"])
     verify_preserve_files(root, manifest)
     catalog = read_json(root / "data/catalog.json")
@@ -1778,7 +1819,7 @@ def _check_blind(root, work, allow_incomplete=False, selected_ids=None, publishe
         if origin == "sampling_reuse_problem":
             expected_old_verdict = prior_entry["final_verdict"]
             if adjudication_path.exists():
-                adjudication = _validate_reuse_adjudication(read_json(adjudication_path), item, body, prior_entry)
+                adjudication = _validate_reuse_adjudication(read_json(adjudication_path), item, body, prior_entry, primary=primary)
                 expected_old_verdict = adjudication["final_old_verdict"]
                 require(expected_old_verdict == "adequate", f"{article_id}: new source-based adjudication must not retain a problem prior")
         elif writer_initial is not None and reviewer_initial is not None:
@@ -1797,7 +1838,8 @@ def _check_blind(root, work, allow_incomplete=False, selected_ids=None, publishe
                     adjudication, writer_coverage_corrections = _validate_fresh_adjudication(read_json(adjudication_path), item, body, writer_initial,
                         reviewer_initial, initial_path, reviewer_initial_path, writer_outline, reviewer_outline,
                         _allowed_file_hashes(work, initial_path, format_hash_aliases),
-                        _allowed_file_hashes(work, reviewer_initial_path, format_hash_aliases))
+                        _allowed_file_hashes(work, reviewer_initial_path, format_hash_aliases),
+                        primary=primary)
                     excluded_writer = set(adjudication["excluded_writer_points"])
                     excluded_reviewer = set(adjudication["excluded_reviewer_points"])
                     expected_old_verdict = adjudication["final_old_verdict"]
@@ -1847,7 +1889,7 @@ def _check_blind(root, work, allow_incomplete=False, selected_ids=None, publishe
                 if transfer is not None and reviewer_outline is not None and reviewer_initial is not None:
                     validate_final_reviewer_transfer(work, transfer, owners, item, body, writer, review,
                         reviewer_outline, reviewer_outline_path, reviewer_initial, reviewer_initial_path,
-                        excluded_reviewer, expected_old_verdict, reviewer_count=reviewer_count)
+                        excluded_reviewer, expected_old_verdict, reviewer_count=reviewer_count, primary=primary)
                 elif transfer is not None:
                     add_pending(article_id, "original-reviewer-evidence")
                 elif reviewer_outline is not None:
@@ -2280,8 +2322,9 @@ def _checkpoint_targets(work, manifest, actor=None, article_id=None):
                     require(record.get("id") == current_id and record.get("actor") == transfer["to"],
                             f"{current_id}: cannot checkpoint transferred reviewer with mismatched identity")
                     targets.append((transfer["to"], role, current_id, path))
+        primary = primary_actor(manifest)
         for directory, role, identity_key in (("adjudications", "adjudication", "decider"),):
-            if actor is not None and actor != "Codex主代理":
+            if actor is not None and actor != primary:
                 continue
             path = Path(work) / directory / (current_id + ".json")
             if path.exists():
@@ -2304,11 +2347,12 @@ def _checkpoint_targets(work, manifest, actor=None, article_id=None):
             record_actor = record.get("actor")
             require(record_actor == path.stem, f"Cannot checkpoint {role} with mismatched actor: {path.name}")
             targets.append((record_actor, role, "run", path))
+    primary = primary_actor(manifest)
     primary_path = Path(work) / "primary-acceptance.json"
-    if article_id is None and (actor is None or actor == "Codex主代理") and primary_path.exists():
+    if article_id is None and (actor is None or actor == primary) and primary_path.exists():
         record = read_json(primary_path)
-        require(record.get("decider") == "Codex主代理", "Cannot checkpoint primary acceptance with mismatched decider")
-        targets.append(("Codex主代理", "primary-acceptance", "run", primary_path))
+        require(record.get("decider") == primary, "Cannot checkpoint primary acceptance with mismatched decider")
+        targets.append((primary, "primary-acceptance", "run", primary_path))
     return targets
 
 
@@ -2327,16 +2371,17 @@ def checkpoint_records(root, work, actor=None, article_id=None):
     require(work != private_root and work.is_relative_to(private_root), "Checkpoints must stay under the private .work directory")
     manifest = read_json(work / "manifest.json")
     require(manifest.get("blind_review") is True, "Checkpoint helper is for new blind-review runs")
+    primary = primary_actor(manifest)
     article_ids = {item["id"] for item in manifest.get("articles", [])}
     known_actors = {name for groups in manifest.get("assignments", {}).values() for name in groups}
-    known_actors.add("Codex主代理")
+    known_actors.add(primary)
     if actor is not None:
         require(isinstance(actor, str) and actor in known_actors,
                 f"Unknown checkpoint actor: {actor!r}")
     if article_id is not None:
         require(isinstance(article_id, str) and article_id in article_ids,
                 f"Unknown checkpoint article ID: {article_id!r}")
-        if actor is not None and actor != "Codex主代理":
+        if actor is not None and actor != primary:
             assigned = any(article_id in ids for role, groups in manifest["assignments"].items()
                            if role in ("writer", "reviewer")
                            for name, ids in groups.items() if name == actor)
@@ -2377,8 +2422,9 @@ def _sync_import(root, import_catalog):
 
 
 def _primary_acceptance_map(acceptance, manifest, allow_subset=False):
-    require(isinstance(acceptance, dict) and acceptance.get("decider") == "Codex主代理",
-            "Primary acceptance must be authored by Codex主代理")
+    primary = primary_actor(manifest)
+    require(isinstance(acceptance, dict) and acceptance.get("decider") == primary,
+            f"Primary acceptance must be authored by {primary}")
     entries = acceptance.get("entries")
     require(isinstance(entries, list), "Primary acceptance must contain an entries list")
     expected_ids = [item["id"] for item in manifest["articles"]]
@@ -2770,7 +2816,7 @@ def _apply(root, work, import_catalog, accepted_only, publication_ids, audit_fil
                           else copy.deepcopy(prior_ledger))
     private_ledger["entries"].extend(new_events)
     private_ledger["revision_date"] = manifest["revision_date"]
-    private_ledger["reviewer"] = f"Codex orchestration; {config['model']} {config['reasoning_effort']} independent review"
+    private_ledger["reviewer"] = f"{orchestrator_label(manifest)}; {config['model']} {config['reasoning_effort']} independent review"
     metadata = catalog["metadata"]
     metadata["summary_reviews"] = review_metadata(audit)
     metadata["summary_revisions"] = revision_metadata(ledger)
@@ -2813,6 +2859,8 @@ def main(argv=None):
                    help="number of independent reviewer groups for a blind-review run (default: 2)")
     p.add_argument("--model", default=MODEL, help="actual model used for this run; frozen in the review inputs")
     p.add_argument("--reasoning-effort", default=EFFORT, help="actual reasoning effort used for this run")
+    p.add_argument("--primary-actor", help="primary agent identity for adjudication and acceptance (default: Codex主代理)")
+    p.add_argument("--orchestrator", help="orchestrator label stored in the private summary ledger")
     p.add_argument("--require-bound-primary-review", action="store_true",
                    help="require primary acceptance receipts bound to the exact review evidence")
     p.add_argument("--source-transition-from", type=Path,
@@ -2846,7 +2894,8 @@ def main(argv=None):
                              require_bound_primary_review=args.require_bound_primary_review, article_ids=article_ids,
                              reviewer_count=args.reviewer_count if args.reviewer_count is not None else 2,
                              source_transition_from=args.source_transition_from, audit_file=args.audit_file,
-                             reuse_audit_run=args.reuse_audit_run)
+                             reuse_audit_run=args.reuse_audit_run,
+                             primary_actor_name=args.primary_actor, orchestrator=args.orchestrator)
         elif args.command == "check":
             manifest, pairs, pending = check(args.root, args.work_dir, args.allow_incomplete, audit_file=args.audit_file)
             result = {"run_id": manifest["run_id"], "passed": len(pairs), "pending_count": len(pending), "pending": pending}

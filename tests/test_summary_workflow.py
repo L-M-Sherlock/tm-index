@@ -2493,6 +2493,49 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(ledger.read_bytes(), b"old ledger")
         self.assertEqual(list(directory.glob(".summary-*")) + list(directory.glob(".summary-backup-*")), [])
 
+    def test_configurable_primary_actor_and_orchestrator_for_gemini_runs(self):
+        work = self.root / ".work/gemini-run"
+        with patch("sys.stdout", new=io.StringIO()):
+            result = flow.main([
+                "--root", str(self.root), "prepare", "--source-dir", str(self.sources),
+                "--source-manifest", str(self.baseline), "--work-dir", str(work), "--run-id", "gemini-run",
+                "--date", "2026-12-08", "--min-body-chars", "20", "--max-body-chars", str(len(self.body) + 1),
+                "--blind-review", "--actor-prefix", "new", "--model", "gemini-4-neon", "--reasoning-effort", "high",
+                "--primary-actor", "Gemini主代理", "--require-bound-primary-review", "--reviewer-count", "2",
+            ])
+        self.assertEqual(result, 0)
+        manifest = flow.read_json(work / "manifest.json")
+        self.assertEqual(manifest["primary_actor"], "Gemini主代理")
+        self.assertEqual(flow.orchestrator_label(manifest), "Gemini orchestration")
+
+        self.write_blind_records(work, writer_old="adequate", reviewer_old="undercovered",
+                                 with_resolution=True, writer_actor="new_writer_1", reviewer_actor="new_reviewer_1")
+        with self.assertRaisesRegex(ValueError, "invalid primary adjudication identity"):
+            flow.check(self.root, work)
+
+        adjudication_path = work / "adjudications/1.json"
+        adjudication = flow.read_json(adjudication_path)
+        flow.write_json(adjudication_path, {**adjudication, "decider": "Gemini主代理"})
+        flow.checkpoint_records(self.root, work, actor="Gemini主代理")
+        self.assertEqual(flow.check(self.root, work)[2], [])
+
+        review_path = work / "reviewers/1.json"
+        review = flow.read_json(review_path)
+        acceptance_entry = {"id": "1", "accepted": True, "summary_sha256": review["summary_sha256"],
+                            "review_sha256": flow.file_hash(review_path)}
+        flow.write_json(work / "primary-acceptance.json", {"decider": "Codex主代理", "bind_review_sha": True,
+                                                           "entries": [acceptance_entry]})
+        with self.assertRaisesRegex(ValueError, "Primary acceptance must be authored by Gemini主代理"):
+            flow.apply(self.root, work)
+
+        flow.write_json(work / "primary-acceptance.json", {"decider": "Gemini主代理", "bind_review_sha": True,
+                                                           "entries": [acceptance_entry]})
+        flow.checkpoint_records(self.root, work, actor="Gemini主代理")
+        applied = flow.apply(self.root, work)
+        self.assertEqual(applied["reviewed"], 1)
+        ledger = self.private_ledger()
+        self.assertEqual(ledger["reviewer"], "Gemini orchestration; gemini-4-neon high independent review")
+
 
 if __name__ == "__main__":
     unittest.main()

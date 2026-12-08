@@ -82,9 +82,11 @@ def verify_protected_files(root, manifest):
 
 
 def prepare(root, source_dir, source_manifest, recovery_dir, work, run_id, audit_date, seed=20261101, per_stratum=15,
-            bounds=BOUNDS, model=base.MODEL, reasoning_effort=base.EFFORT, report_path=None, *, audit_file=None):
+            bounds=BOUNDS, model=base.MODEL, reasoning_effort=base.EFFORT, report_path=None, *, audit_file=None,
+            primary_actor_name=None):
     base._require_private_work(root, work)
     validate_config(bounds, model, reasoning_effort)
+    primary = base._valid_label(primary_actor_name, "primary_actor") if primary_actor_name is not None else None
     archive_path = history.private_audit_path(root, audit_file)
     export_path = history.private_audit_path(root, report_path) if report_path is not None else None
     base.require(export_path != archive_path, "Standalone report must be separate from the local audit archive")
@@ -101,6 +103,8 @@ def prepare(root, source_dir, source_manifest, recovery_dir, work, run_id, audit
                 "chunk_chars": 6000, "strata": strata, "population": population, "articles": [], "source_errors": []}
     if audit_file is not None:
         manifest["audit_file"] = str(archive_path)
+    if primary is not None and primary != base.PRIMARY_ACTOR:
+        manifest["primary_actor"] = primary
     if export_path is not None:
         manifest["private_report_path"] = str(export_path)
     for index, row in selected:
@@ -288,7 +292,8 @@ def check(root, work, allow_pending=False, allow_unavailable=False):
             adjudication = base.read_json(path)
             base.require(adjudication.get("id") == id and adjudication.get("final_verdict") in VERDICTS, "Invalid final adjudication")
             base.require(adjudication.get("first_assessment_sha256") == file_hash(first_path) and adjudication.get("independent_assessment_sha256") == file_hash(second_path), "Adjudication used stale initial judgments")
-            base.require(adjudication.get("decider") == "Codex主代理", "Adjudication must be made by the primary agent")
+            base.require(adjudication.get("decider") == base.primary_actor(manifest),
+                         "Adjudication must be made by the primary agent")
             base.nonempty(adjudication.get("rationale"), "Missing adjudication rationale")
             base.validate_spans(adjudication, item)
         records.append({"id": id, "title": item["title"], "url": item["url"], "stratum": item["stratum"],
@@ -389,6 +394,7 @@ def main(argv=None):
     p.add_argument("--bounds", type=int, nargs="+", default=BOUNDS)
     p.add_argument("--model", default=base.MODEL)
     p.add_argument("--reasoning-effort", default=base.EFFORT)
+    p.add_argument("--primary-actor", help="primary agent identity for adjudication (default: Codex主代理)")
     p.add_argument("--report-path", type=Path, help="also export a standalone report to an explicitly private path")
     for command in ("check", "report"):
         p = sub.add_parser(command)
@@ -400,7 +406,8 @@ def main(argv=None):
     try:
         if args.command == "prepare":
             result = prepare(args.root, args.source_dir, args.source_manifest, args.recovery_dir, args.work_dir, args.run_id, args.date, args.seed, args.per_stratum,
-                             args.bounds, args.model, args.reasoning_effort, args.report_path, audit_file=args.audit_file)
+                             args.bounds, args.model, args.reasoning_effort, args.report_path, audit_file=args.audit_file,
+                             primary_actor_name=args.primary_actor)
         elif args.command == "check":
             m, records, pending, gaps = check(args.root, args.work_dir, args.allow_pending, args.allow_unavailable)
             result = {"run_id": m["run_id"], "checked": len(records), "pending": len(pending), "source_gaps": len(gaps)}

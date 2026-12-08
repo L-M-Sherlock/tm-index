@@ -7,6 +7,7 @@
 - 正文存档只读。脚本只负责资料准备、验证和应用，不生成总结或调用模型 API。
 - 使用 `scripts/summary_workflow.py` 更新或同步总结，保留修订历史，防止旧导出覆盖已验收稿。
 - 不因等待超时、预选项或没有回复而推定用户作出了选择或授权。
+- 由 Gemini 执行的新批次默认对齐 `gpt-6-luna` 成本档位：摘要写作、独立复核及引文审阅子代理使用 Gemini 4 Hydrogen（`flash` 档），并在工作流中如实传入 `--model gemini-4-hydrogen --primary-actor Gemini主代理` 与实际 `--reasoning-effort`。
 
 # 知乎备份增量维护
 
