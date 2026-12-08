@@ -6,6 +6,22 @@ Thoughts Memo 汉化组译文的摘要、关键词、原作者和双向引用索
 
 点击「导出 TXT」可下载当前筛选结果，包含所有页的匹配文章，并按发表时间从早到晚排列。
 
+本地其他项目或脚本可直接通过 CLI 导出与网页一致的 TXT：
+
+```sh
+python3 scripts/export_txt.py -o summaries.txt
+```
+
+也支持 `-o -` 输出到标准输出，以及 `--keyword`、`--author`、`--publisher`、`--query` 筛选。
+
+从包含备份链接的文本导出合并 Markdown（支持标准输入或 `-i <文件>`，默认联网抓取，也可通过 `--archive` 读取本地 `ZhiHuArchive` 目录）：
+
+```sh
+python3 scripts/export_txt.py --keyword 间隔重复 -o - | python3 scripts/export_markdown.py --include-answers -o bundle.md
+```
+
+同样支持 `--answer-level`（`3`/`2`/`1`/`all`，默认 `3`）、`--answer-limit`（默认 `3`，可用 `--no-answer-limit` 不限）与 `-o -` 输出到标准输出。
+
 TXT 和 Markdown 的导出文件名均附带导出时间戳（UTC，精确到毫秒），例如 `译文摘要汇编_2026-10-29T10-30-00-123Z.txt`。
 
 译文列表默认按译文赞数从高到低排列，也可以按发布日期、被译文文章或回答引用次数，以及引用回答的最高或累计赞数排序；排序指标和升降序可分别选择。展开译文后，其引用回答也可以分别选择排序指标和方向。文章和回答的赞数来自本地存档，并非实时数据。
